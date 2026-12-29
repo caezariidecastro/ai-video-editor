@@ -1,0 +1,69 @@
+name: Bug report
+description: Report a reproducible failure in scripts, tooling, or production behavior.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include a small reproduction and measured results. Remove credentials,
+        private media, personal paths, and sensitive logs before submitting.
+  - type: input
+    id: location
+    attributes:
+      label: Affected script or project
+      description: Give a repository-relative path and revision, if known.
+      placeholder: scripts/render/render-project.ps1 at commit ...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the command, working directory, and minimal safe inputs.
+      placeholder: |
+        1. From the repository root ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include the exit status and effect on output or existing work.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and relevant versions
+      description: Report only tools involved in the failure; mark unavailable details as unknown.
+      placeholder: |
+        OS:
+        Node.js / npm:
+        Python interpreter or virtual environment:
+        PowerShell or Bash:
+        Renderer / FFmpeg / browser / GPU, if relevant:
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Paste a short redacted error excerpt or link to an approved artifact. Do not upload private assets.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for an existing report of this problem.
+          required: true
+        - label: I removed credentials and private information from the report and attachments.
+          required: true

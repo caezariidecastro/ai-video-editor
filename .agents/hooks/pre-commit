@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if ! command -v node >/dev/null 2>&1; then
+    echo 'Guidance check requires the existing Node.js runtime on PATH.' >&2
+    exit 1
+fi
+
+exec node .agents/hooks/check-guidance.cjs --staged

@@ -1,0 +1,40 @@
+name: Documentation improvement
+description: Report unclear, missing, or incorrect instructions or examples.
+title: "[Docs] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Document and section
+      description: Give the repository-relative Markdown path and heading.
+      placeholder: .agents/instructions/python.md, validation guidance
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem with the current guidance
+      description: Explain what a reader cannot complete or what conflicts with observed behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction and evidence
+      description: Include relevant installed versions or official documentation links when the correction depends on a tool.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How to verify the correction
+      description: State a check a reader can perform without exposing secrets or changing production.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials, private assets, and sensitive output from the report.
+          required: true

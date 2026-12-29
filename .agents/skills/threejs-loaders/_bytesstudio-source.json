@@ -1,0 +1,14 @@
+{
+  "name": "threejs-loaders",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-loaders",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-loaders",
+  "upstreamSkillSha256": "5b3f786126afae7a1dcf96d96898fef54294cae7891767a872013249bb68f019",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "6278156d848fb721accb044ebe50eb961f80e15c9d56ad337d4986552c8fcb43",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

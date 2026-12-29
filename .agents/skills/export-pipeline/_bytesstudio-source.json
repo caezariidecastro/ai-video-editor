@@ -1,0 +1,17 @@
+{
+  "name": "export-pipeline",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/export-pipeline",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/export-pipeline",
+  "upstreamSkillSha256": "5e754b14b0cad83a6a9fa939c64082be3b2358c74f4cdad637c8bd179d3314e1",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "96afeb3c2bb8aab3c590dcdcfca361f3df07362b6ec4de7060748b2d65ded521",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

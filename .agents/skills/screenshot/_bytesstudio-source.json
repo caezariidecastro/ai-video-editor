@@ -1,0 +1,16 @@
+{
+  "name": "screenshot",
+  "repository": "openai/skills",
+  "path": "skills/.curated/screenshot",
+  "commit": "49f948faa9258a0c61caceaf225e179651397431",
+  "sourceUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/screenshot",
+  "upstreamSkillSha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+    "Windows examples use existing PowerShell 7 without execution-policy bypass",
+    "Windows helper avoids assigning the read-only HOME automatic variable"
+  ],
+  "installedSkillSha256": "ce988353e1f54682c7476632ffbbe841ecfa0d89add7f6b3629437f05934547c",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "transcribe",
+  "repository": "openai/skills",
+  "path": "skills/.curated/transcribe",
+  "commit": "49f948faa9258a0c61caceaf225e179651397431",
+  "sourceUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe",
+  "upstreamSkillSha256": "f530021da9f377362ee4214e0bc689cbb5404640d2eb88ee272d51d61f530a09",
+  "conditions": [
+    "Optional OpenAI API workflow; SDK/key and authorization for paid use/private upload required before use; no API called"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "41d15b6b90b787cfbf8275ebe458833fedeaa3aab31be38416e84db9d52de84a",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

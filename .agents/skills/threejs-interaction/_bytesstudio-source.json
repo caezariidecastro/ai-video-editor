@@ -1,0 +1,14 @@
+{
+  "name": "threejs-interaction",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-interaction",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-interaction",
+  "upstreamSkillSha256": "25af1051b1d00f7a5ba8fe6b6a09486a6b883faa8cfff5caeb22487b7cb9c41b",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "b6416da123efee0d7d051fc5af77680fd0248c991d1a100d06e2f3b94baa6ece",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

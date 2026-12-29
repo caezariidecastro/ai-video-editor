@@ -1,0 +1,24 @@
+{
+  "name": "motion-design-craft",
+  "repository": "iamaanahmad/agents-video-editing-skills",
+  "path": "skills/motion-design-craft",
+  "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/motion-design-craft",
+  "upstreamSkillSha256": "8cb3000ae80bd42604faf68b25d7cbaab89d6286af74f0859e8a50bec5f631de",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "8cb3000ae80bd42604faf68b25d7cbaab89d6286af74f0859e8a50bec5f631de"
+    }
+  ],
+  "installedSkillSha256": "a07c6cd6421fdf6b4d2d30cbec4fa1a7e0d45bccfb3aa6f05c1fb44fd27ec12c",
+  "patches": [
+    "Added local tool/timing/authorization guidance",
+    "Set Sound as default original music/SFX provider and preserved music-use constraints",
+    "Removed floating HyperFrames install suggestion where present"
+  ],
+  "conditions": [
+    "Instruction-only extension; no generation, provider account or runtime activation performed"
+  ]
+}

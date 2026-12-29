@@ -1,0 +1,28 @@
+{
+  "name": "music-supervision-scoring",
+  "repository": "calesthio/generative-media-skills",
+  "path": "skills/production/audio-craft/music-supervision-scoring",
+  "commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/calesthio/generative-media-skills/tree/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/audio-craft/music-supervision-scoring",
+  "upstreamSkillSha256": "b6c94b209dd9da72a2e8a5d8bffebfe72463654a3bf633ea7792037dd6c7a124",
+  "files": [
+    {
+      "path": "EVAL.md",
+      "sha256": "cddf532f6338f9b12437e9d7ed792aacdbddd0def4488a64cde358a19d60df43"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "b6c94b209dd9da72a2e8a5d8bffebfe72463654a3bf633ea7792037dd6c7a124"
+    }
+  ],
+  "installedSkillSha256": "a9055b85f19e296d1b758aab01157d63e575d13e0b21ca767a2849dc49aa8cb9",
+  "patches": [
+    "Added local tool/timing/authorization guidance",
+    "Set Sound as default original music/SFX provider and preserved music-use constraints",
+    "Removed floating HyperFrames install suggestion where present"
+  ],
+  "conditions": [
+    "Instruction-only extension; no generation, provider account or runtime activation performed"
+  ]
+}

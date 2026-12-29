@@ -1,0 +1,14 @@
+{
+  "name": "threejs-shaders",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-shaders",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-shaders",
+  "upstreamSkillSha256": "a21bffbbcf3c731916157ff4a65c6e8975b3ac7d55943e04fa992ba1ae832593",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "ab7faf514f9735299e46b38f02570869658303b44f7a581d76f1f44afa6a5cc4",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

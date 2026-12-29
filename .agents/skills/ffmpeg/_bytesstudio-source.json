@@ -1,0 +1,14 @@
+{
+  "name": "ffmpeg",
+  "repository": "n0an/ffmpeg-skill",
+  "path": "ffmpeg",
+  "commit": "452914a187c31964b42130ce4a0ba409ef64bd45",
+  "sourceUrl": "https://github.com/n0an/ffmpeg-skill/tree/452914a187c31964b42130ce4a0ba409ef64bd45/ffmpeg",
+  "upstreamSkillSha256": "31d9c043483e8281b7811294f6b9eb556d52be11a96b928ddaaf1ff64280d22f",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "674d213d52a0847399e288746589cd3d4c61832a3768a35516d9b0b1371a0bc0",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

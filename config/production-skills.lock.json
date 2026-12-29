@@ -1,0 +1,2207 @@
+{
+  "schemaVersion": 1,
+  "scope": "BytesStudio project-local skills",
+  "newSkillCount": 54,
+  "previousSkillCount": 25,
+  "totalDiscoveredSkillCount": 79,
+  "skills": [
+    {
+      "name": "gsap-plugins",
+      "repository": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "9272a4e1481e1c2dd428791641389f562bdd8c1b5860cacf04dfe043bcb16cf3",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "69df7816261460cd9f7c3e22ca2db71674fe5f33a07af525add2edd00d948ec5",
+          "bytes": 677
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9272a4e1481e1c2dd428791641389f562bdd8c1b5860cacf04dfe043bcb16cf3",
+          "bytes": 22415
+        }
+      ]
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "repository": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "e8b153ccbca4c659a95fc475fb4d5a8fe16a7ef1775f0a762d6490985889b18e",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "93aa0f249511f3f11ee22ee47e8f620cfe8873cdfd4d1fb49c4fbf6530491df9",
+          "bytes": 695
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e8b153ccbca4c659a95fc475fb4d5a8fe16a7ef1775f0a762d6490985889b18e",
+          "bytes": 19089
+        }
+      ]
+    },
+    {
+      "name": "gsap-react",
+      "repository": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react",
+      "license": "MIT",
+      "conditions": [
+        "Framework-specific examples apply only to projects using that framework; no React/Vue/Svelte dependency installed"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "edb95866fa7eb93130771c65f04564cc08fe01c09e37716b0f19f8f5c3969653",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "ea77b0c12f76c681c168e359223f7afbe021f8e2f39187239ddea446f1b05033",
+          "bytes": 796
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "edb95866fa7eb93130771c65f04564cc08fe01c09e37716b0f19f8f5c3969653",
+          "bytes": 7103
+        }
+      ]
+    },
+    {
+      "name": "gsap-frameworks",
+      "repository": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-frameworks",
+      "license": "MIT",
+      "conditions": [
+        "Framework-specific examples apply only to projects using that framework; no React/Vue/Svelte dependency installed"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "4bd45770bfc45254eef86075c408ca9c1c3e14e4a831dfbc3204eceef7d672a8",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "0d77a7641453d3530904100c820d3eaafcaf472787a091fec93b6c0547f650c5",
+          "bytes": 811
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "4bd45770bfc45254eef86075c408ca9c1c3e14e4a831dfbc3204eceef7d672a8",
+          "bytes": 11290
+        }
+      ]
+    },
+    {
+      "name": "threejs-asset-pipeline",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-asset-pipeline",
+      "license": "MIT",
+      "conditions": [
+        "gltf-transform optional CLI not installed; use only after separate runtime review"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "d57b06d074d5898025c574830c71afdbc928b4d1bb8185f97daf9773ac5d58b2",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "039ab16d7a3f5bf36da232ae008d1f794fe8cac320e8188d3b7025fc26f6bdc3",
+          "bytes": 806
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d57b06d074d5898025c574830c71afdbc928b4d1bb8185f97daf9773ac5d58b2",
+          "bytes": 12591
+        }
+      ]
+    },
+    {
+      "name": "threejs-audio",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-audio",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "8356127b0c4387dfecb6a5f5defc0ef7559b63401965d085d80fb2337c42b6f5",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "4cb37d2d0509a7ba89f00540cc174a64b70e544b62543f1a4f42b15ca3816ab3",
+          "bytes": 686
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8356127b0c4387dfecb6a5f5defc0ef7559b63401965d085d80fb2337c42b6f5",
+          "bytes": 6594
+        }
+      ]
+    },
+    {
+      "name": "threejs-exporters",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-exporters",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "c4042eba6a8800c737208c9f51a43b977c72c9206f17d2d3ffe594b751e196f8",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "15bd9804d0a119b833f6f351bb43d8cc154622012a644917b8ffd6edbf153ab3",
+          "bytes": 698
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c4042eba6a8800c737208c9f51a43b977c72c9206f17d2d3ffe594b751e196f8",
+          "bytes": 8998
+        }
+      ]
+    },
+    {
+      "name": "threejs-interaction",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-interaction",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "b6416da123efee0d7d051fc5af77680fd0248c991d1a100d06e2f3b94baa6ece",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "ac9e98cbc45695789d9da3e0f5a2997eb4e47667d5867307599423ece4d6a6db",
+          "bytes": 704
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "b6416da123efee0d7d051fc5af77680fd0248c991d1a100d06e2f3b94baa6ece",
+          "bytes": 9518
+        }
+      ]
+    },
+    {
+      "name": "threejs-labels",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-labels",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "d3bdab0949c789ea4b124fb8d8be1cbdbb3e9def14a9f7b5080b8a8b36733b1b",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "c84ff3017eb32229ae9780d88c83baee4c831c4cec991bdb667f77a7ef58e8a5",
+          "bytes": 689
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d3bdab0949c789ea4b124fb8d8be1cbdbb3e9def14a9f7b5080b8a8b36733b1b",
+          "bytes": 8653
+        }
+      ]
+    },
+    {
+      "name": "threejs-loaders",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-loaders",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "6278156d848fb721accb044ebe50eb961f80e15c9d56ad337d4986552c8fcb43",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "6826e5be80fd288a6921a5b49620c8ca51ab3b2e7adad4b15d26b704f8c6cf57",
+          "bytes": 692
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "6278156d848fb721accb044ebe50eb961f80e15c9d56ad337d4986552c8fcb43",
+          "bytes": 10062
+        }
+      ]
+    },
+    {
+      "name": "threejs-performance",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-performance",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "8a22b222d16329d04a22e757929b1865444844b0a766c9637a1caabc6d350375",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "4392636fdfd9578165ebb5776bbcc457438cc685857ebc5b8954a3332f4dbf19",
+          "bytes": 704
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "8a22b222d16329d04a22e757929b1865444844b0a766c9637a1caabc6d350375",
+          "bytes": 15248
+        }
+      ]
+    },
+    {
+      "name": "threejs-postprocessing",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-postprocessing",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "c902d9154a3d9872f3254e8b0d4f2568942e6b8a7386629541340867e0ea8b12",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "e2ad7cd92d86b0d1634251be42040395cb1134087a24abd31273e3eb8870d0a8",
+          "bytes": 713
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c902d9154a3d9872f3254e8b0d4f2568942e6b8a7386629541340867e0ea8b12",
+          "bytes": 15539
+        }
+      ]
+    },
+    {
+      "name": "threejs-shaders",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-shaders",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "ab7faf514f9735299e46b38f02570869658303b44f7a581d76f1f44afa6a5cc4",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "a9ba65d65f4cb30b5488858078b6f70bf76a3d081dbed86d7eb329fc53c6754a",
+          "bytes": 692
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ab7faf514f9735299e46b38f02570869658303b44f7a581d76f1f44afa6a5cc4",
+          "bytes": 15105
+        }
+      ]
+    },
+    {
+      "name": "threejs-textures",
+      "repository": "cloudai-x/threejs-skills",
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-textures",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "49aefd10214a6beceae5a895e8b951de7d2ee2eaa736cf0a4143ca4a50387368",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "116446be3d59630b3bbf6d6ac3871cae832de6b877c8d3e670d7a8ac2441ca3f",
+          "bytes": 695
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "bytes": 1066
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "49aefd10214a6beceae5a895e8b951de7d2ee2eaa736cf0a4143ca4a50387368",
+          "bytes": 10889
+        }
+      ]
+    },
+    {
+      "name": "blender-modeler",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/blender-modeler",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "dffe5c756dc80715ccbf6e77446697c1808887fcc42802d0d00b1c00e51ce6a4",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "354be786308b00d7a835a762be69150eb4deeda4ada7d9b54964e2eb813a0d97",
+          "bytes": 909
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/modifier-stack.md",
+          "sha256": "705b242c0c4f187ef76287a5048f7a28ea7f153c134ca48edcc015af796c900a",
+          "bytes": 1412
+        },
+        {
+          "path": "references/scene-organization.md",
+          "sha256": "fa659b29d4be872918c3cb45bce294e535e99baa6acb27c6bf3829d381cf21e5",
+          "bytes": 980
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "dffe5c756dc80715ccbf6e77446697c1808887fcc42802d0d00b1c00e51ce6a4",
+          "bytes": 6082
+        }
+      ]
+    },
+    {
+      "name": "hard-surface",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/hard-surface",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "73608bf0a8e7593ed7f729fc435847f5ec1c16803e5a860fee7512fc3f783ace",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "0df6655284d4a36ae421056695e05c913337e82923281fb28dad08e12085e426",
+          "bytes": 900
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/boolean-workflow.md",
+          "sha256": "ee7a74ab530d40741864218f8604861d70b856ce478943b784235b6c7831df0c",
+          "bytes": 1039
+        },
+        {
+          "path": "references/greeble-patterns.md",
+          "sha256": "289815eab3a92ac2ebb071f75423945f5d00015b29e693dafa37fc3bd857cdb3",
+          "bytes": 808
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "73608bf0a8e7593ed7f729fc435847f5ec1c16803e5a860fee7512fc3f783ace",
+          "bytes": 6527
+        }
+      ]
+    },
+    {
+      "name": "prop-artist",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/prop-artist",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "c4ba1463708b312c6b159a8e0fbd494f6e2282c1bb08269bb0aabd46a3814f07",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "1bc2802d706ca965bc6de02f09964c6b33ddd7804d8f46e49c396ef36e24783f",
+          "bytes": 897
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/everyday-prop-checklist.md",
+          "sha256": "e62b07c0c62be963ba101bf1c91340204c750fc244a37f0a156618bc436920c6",
+          "bytes": 331
+        },
+        {
+          "path": "references/kitbash-library.md",
+          "sha256": "e1c50514a674920efe7ed745d1f21ebc1fb1bdde38ace132909e5524759fc5ea",
+          "bytes": 422
+        },
+        {
+          "path": "references/prop-tiers.md",
+          "sha256": "8f3427f8c38bc97780ab5f11c86a07d66c08c13b20ba4e7f995859e77eb4af56",
+          "bytes": 743
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c4ba1463708b312c6b159a8e0fbd494f6e2282c1bb08269bb0aabd46a3814f07",
+          "bytes": 3755
+        }
+      ]
+    },
+    {
+      "name": "environment-artist",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/environment-artist",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "bedb74f1d7990e262aa88b3769fc3bf8f96128813802115651af79738b4353c3",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "b65b3c665de9ae11bdccdcaa9dcc22684c77b27b45f0e7e8e32d44e74b696f1b",
+          "bytes": 918
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/composition.md",
+          "sha256": "422dd5075cf943a3b506fbcd8ae806458f9a0811c14880ee84c9213f50a21277",
+          "bytes": 1241
+        },
+        {
+          "path": "references/modular-kits.md",
+          "sha256": "90cf2c12a88065bb787a6748ce2178a7d73bf02d159aeac0907ece203690bd9b",
+          "bytes": 890
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "bedb74f1d7990e262aa88b3769fc3bf8f96128813802115651af79738b4353c3",
+          "bytes": 5959
+        }
+      ]
+    },
+    {
+      "name": "character-artist",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/character-artist",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "50fc37726bbe1ed4b1e6ea6b07ee7ac3d72f0057fd2308938a5413c1b98c7b02",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "f9e4b78ed37ac100dc1c739457656205e9400ac2311d25d620addfb2aab4a9a2",
+          "bytes": 912
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/body-proportions.md",
+          "sha256": "1e4b4259377a3e3d75047609ad54455978a5ac0fb44ef1e83765ebf18bc5be54",
+          "bytes": 484
+        },
+        {
+          "path": "references/facial-topology.md",
+          "sha256": "4374fbe740605e9b736d92c15a51371e3bb8a068f32d4a3eb21d73a47a400d8e",
+          "bytes": 1115
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "50fc37726bbe1ed4b1e6ea6b07ee7ac3d72f0057fd2308938a5413c1b98c7b02",
+          "bytes": 5037
+        }
+      ]
+    },
+    {
+      "name": "sculpting",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/sculpting",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "4086e7e355d8462432b2553a91e53c21162ed4e821a5a036d3bc4b7045b5f06a",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "08b098e859a069a3fbb8dfb2debe028337bd6dcfbeda9dac1797983e9c883fb7",
+          "bytes": 891
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/brush-guide.md",
+          "sha256": "84fe39b75498e31709e2f9b98b62eb671e1e4b6eecb6a949e1270fbc210e0f80",
+          "bytes": 1127
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "4086e7e355d8462432b2553a91e53c21162ed4e821a5a036d3bc4b7045b5f06a",
+          "bytes": 5142
+        }
+      ]
+    },
+    {
+      "name": "retopology",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/retopology",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "91aa5f73a886f60075e739fc89a6c781c289278e1c9af14e99745345bda3eada",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "deeda44017a5eddd6d5efe7de33e4fed6fbd1c688fed4141738202d6b51d18d2",
+          "bytes": 894
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/facial-retopo.md",
+          "sha256": "84803d2408683f77ecdf56048c73232e85a5ae5fceeb8bc361809d8875149c2b",
+          "bytes": 1076
+        },
+        {
+          "path": "references/game-cinematic-topo.md",
+          "sha256": "86a6325f1f6417fb2d944e6c7cc11cf05ec5c6ab254294a1028b9df667f95390",
+          "bytes": 1063
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "91aa5f73a886f60075e739fc89a6c781c289278e1c9af14e99745345bda3eada",
+          "bytes": 4764
+        }
+      ]
+    },
+    {
+      "name": "uv-workflow",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/uv-workflow",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "c44e282c481d426db5320651e45fd47c6799e80ec6e01932a95e953849c360dc",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "9600e88d5ebe6904e8779fbd6cb28845f6246d6a21c27b03f730aabe8f16a307",
+          "bytes": 897
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/texel-density.md",
+          "sha256": "3b0b6bcb6468f1f630496176fe28ecd128f1638028260ba6f546324ddf9f3dcf",
+          "bytes": 542
+        },
+        {
+          "path": "references/trim-sheets.md",
+          "sha256": "5b16006a6b4fe5107404ec404b9c27f9393613e2d6fdbdd63ab04dd2458b08e4",
+          "bytes": 951
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c44e282c481d426db5320651e45fd47c6799e80ec6e01932a95e953849c360dc",
+          "bytes": 5146
+        }
+      ]
+    },
+    {
+      "name": "materials",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/materials",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "1e86b312bdc3403779c143cfd108a4e82826db3c9d7fca7d13e7024f324037d7",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "5f98c012c1d10a1d76157318fd1cda92654aa9360f0ac33fd5f4d13db4a7d907",
+          "bytes": 891
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/procedural-patterns.md",
+          "sha256": "e425b825109d850269192b5c6a856c33a422974b94b03c1bf2df256376edeb40",
+          "bytes": 1042
+        },
+        {
+          "path": "references/surface-recipes.md",
+          "sha256": "ca3213fd8943042fc4f32c01912ba3c98e04fd836f074b05d6678f96ffa204e7",
+          "bytes": 608
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1e86b312bdc3403779c143cfd108a4e82826db3c9d7fca7d13e7024f324037d7",
+          "bytes": 4748
+        }
+      ]
+    },
+    {
+      "name": "texture-workflow",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/texture-workflow",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "cc08ad4a57f958a79908c67168b4a4bfecf64a6d9b1b602b9692233afd468ef7",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "6b8510340da3c7642e6531478799b7af215224ac9c16c8f8722f3f460a23dee8",
+          "bytes": 912
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/bake-troubleshooting.md",
+          "sha256": "13d12f59de2a70e76b02f6e611acd9582c283ba6d829cbe3fa513f361d04a026",
+          "bytes": 1136
+        },
+        {
+          "path": "references/orm-packing.md",
+          "sha256": "9b8b1cac124820d8d0fe0e6d4f610d55532caaffd446e6a3aed1a47f26eb5d6c",
+          "bytes": 891
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "cc08ad4a57f958a79908c67168b4a4bfecf64a6d9b1b602b9692233afd468ef7",
+          "bytes": 4924
+        }
+      ]
+    },
+    {
+      "name": "lighting",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/lighting",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "b8d78e7cb6b062d285ee469e69ba842cb46dac62568eb32d9f850fb51dd0e3a4",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "a62b9ee163fd7310924b4f4333751e0eacdaf8bfce308a29f9c43be1dcead98a",
+          "bytes": 888
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/cinematic-light-rigs.md",
+          "sha256": "651883fdad2ebba49f12514e01fce10d8e465c047f6e820d3f3a689c23b31e5b",
+          "bytes": 968
+        },
+        {
+          "path": "references/horror-lighting-setups.md",
+          "sha256": "5b1b4767983ede817e27d63b5c772bf101842618d9cb4f023a4bf73561250c90",
+          "bytes": 1180
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "b8d78e7cb6b062d285ee469e69ba842cb46dac62568eb32d9f850fb51dd0e3a4",
+          "bytes": 4604
+        }
+      ]
+    },
+    {
+      "name": "rendering",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/rendering",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "7c53f3b5d6c8229d28d2b632b93b97032d499f313cdb39c4f4dc76584920c271",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "14ceb2e2705990325ad7dab3087af6455f56c58672f08a59d654cd5dfd3cd20c",
+          "bytes": 891
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/npr-rendering.md",
+          "sha256": "9fef29b76905d04dbe5ab905b0073a14465531ef7d750491637d91563c1618ff",
+          "bytes": 897
+        },
+        {
+          "path": "references/render-passes.md",
+          "sha256": "3bd1590431349b76ccb82a3d3589779baa29b1426c42f900cca19c1332f1a313",
+          "bytes": 1002
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7c53f3b5d6c8229d28d2b632b93b97032d499f313cdb39c4f4dc76584920c271",
+          "bytes": 5670
+        }
+      ]
+    },
+    {
+      "name": "lookdev",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/lookdev",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "c8d5cb8294e6fb378ccb9f72a70bc9a374ecb46b8a7e111e911227ff938a7d21",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "44987e94f633e33824d22935ccfe85c2266b57fd88c357c5f7f0b45a41b2c68f",
+          "bytes": 885
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/lookdev-checklist.md",
+          "sha256": "e32e5e812c5988fcdd4a88893c6df6a88158531b32349c46d642cd55ab785c57",
+          "bytes": 195
+        },
+        {
+          "path": "references/lookdev-rig.md",
+          "sha256": "9ac339934e95926aa795742b97d4d28566550cff18118571800a854aa9eb5a56",
+          "bytes": 132
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "c8d5cb8294e6fb378ccb9f72a70bc9a374ecb46b8a7e111e911227ff938a7d21",
+          "bytes": 2845
+        }
+      ]
+    },
+    {
+      "name": "asset-optimization",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/asset-optimization",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "f4a41879e95410fa6052cff50626391e2b851a070e2a03d84fac99ebc6c42117",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "1e8b307525409f29220212e7cf2d79847f482c464b757312600bcf6a81cb913a",
+          "bytes": 918
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/lod-strategies.md",
+          "sha256": "3aeb430c3f00a7be39318d2959a9bc0fcbfa53e113fc3034ac0d1496c9830cc7",
+          "bytes": 514
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "f4a41879e95410fa6052cff50626391e2b851a070e2a03d84fac99ebc6c42117",
+          "bytes": 4647
+        }
+      ]
+    },
+    {
+      "name": "export-pipeline",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/export-pipeline",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "96afeb3c2bb8aab3c590dcdcfca361f3df07362b6ec4de7060748b2d65ded521",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "abf76b6ee0500e00a3c0ea3c2d32cf40c161e92e405bee42849b2bc447bf96e4",
+          "bytes": 909
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/engine-import.md",
+          "sha256": "a3df6b555aa8d55c2ae851537622804234f1613cab54003dfe93f307192cd153",
+          "bytes": 753
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "96afeb3c2bb8aab3c590dcdcfca361f3df07362b6ec4de7060748b2d65ded521",
+          "bytes": 5115
+        }
+      ]
+    },
+    {
+      "name": "qa-review",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/qa-review",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "0880aab465a768fb2a4ad9e3d4dae7ad8ada42e62aac0eeeef0996348793db5d",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "328fa2effbf634d2f09907bd320882185339c35df8ff49c90431d4834258bd84",
+          "bytes": 891
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/qa-verdict-template.md",
+          "sha256": "25ed0cd39ebb15385287b41f3f2ababe871b52e80887846013b6d7db5dc6e15f",
+          "bytes": 239
+        },
+        {
+          "path": "references/screenshot-angles.md",
+          "sha256": "5134187e427027fc6fd4187df6be9168e8db361801b08683899ac6c89dfa4091",
+          "bytes": 141
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0880aab465a768fb2a4ad9e3d4dae7ad8ada42e62aac0eeeef0996348793db5d",
+          "bytes": 3204
+        }
+      ]
+    },
+    {
+      "name": "realistic-style",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/realistic-style",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "66d850cc4fc814b1b70170fe20d405d966f8132ddc9c324981df808dd8cb4f34",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "3685d5d65adce156eb4395dd5d472431926b27323a9a2b1e79fef9fd3a7ffc8a",
+          "bytes": 909
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/pbr-values.md",
+          "sha256": "1da57036ca3897796b40c2c802fb0f8fe3a3300b101c78964a51366ce003954d",
+          "bytes": 1487
+        },
+        {
+          "path": "references/scan-cleanup.md",
+          "sha256": "afedf1eed50739af7d1868155cd3c56356770638c6a49d477adb459498d6d266",
+          "bytes": 1421
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "66d850cc4fc814b1b70170fe20d405d966f8132ddc9c324981df808dd8cb4f34",
+          "bytes": 5030
+        }
+      ]
+    },
+    {
+      "name": "stylized-style",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/stylized-style",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "9d10b6f8e99b8986dd167ebded9b321fe72ab01a3b6d2023154e89654a56a06f",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "3095b04db0836e4f062f26cae7967db917aacfe1f0903e523af71add9f277d6d",
+          "bytes": 906
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/npr-shaders.md",
+          "sha256": "acba8c1818ab1099f4ad0ad7cacd8126b3274fd0ba6da55a30001b391e0d519c",
+          "bytes": 1121
+        },
+        {
+          "path": "references/palette-examples.md",
+          "sha256": "31dfc76206c76ad5831636e56020879573eda56a695948860b5b235a6e85fa9a",
+          "bytes": 1036
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9d10b6f8e99b8986dd167ebded9b321fe72ab01a3b6d2023154e89654a56a06f",
+          "bytes": 5302
+        }
+      ]
+    },
+    {
+      "name": "animation",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/animation",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "f9a5d1a4c3be58e625594fc74144a77b6bd73a71b47605dd7b9aa894d931c58e",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "5c2199f08e9d136c6a02f2d39ccf3c1a52cf98ba2c95a6235dba566fc58548e7",
+          "bytes": 891
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/combat-animation.md",
+          "sha256": "9db8019516af22e7b5ec8a2cb7fcc4f4631029bcfeb01a4cb7be8dbb74b36c3f",
+          "bytes": 1113
+        },
+        {
+          "path": "references/walk-cycle.md",
+          "sha256": "5ac01bfacc8d3daa864362a70b3751cfd32a17710708f6f2c93bd1afee77dd6a",
+          "bytes": 553
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "f9a5d1a4c3be58e625594fc74144a77b6bd73a71b47605dd7b9aa894d931c58e",
+          "bytes": 4410
+        }
+      ]
+    },
+    {
+      "name": "rigging",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/rigging",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "54feed84cc28d4aaf6297c797cf5c165cb3df8aebc8835235764c2b200aa21bc",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "d799c605792621313a75621cf87eb2288995f4457cb97c71ce90b7b7d08945c7",
+          "bytes": 885
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/humanoid-rig.md",
+          "sha256": "975f962367b681d879273671fbc26c111bbfd370eb2751bee3f6ea6a045659b8",
+          "bytes": 1044
+        },
+        {
+          "path": "references/mechanical-rig.md",
+          "sha256": "d6f9cbb73e44f0e54ec1d31ededf58b48c9a016ffc7051b6a543f083ef42410c",
+          "bytes": 1100
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "54feed84cc28d4aaf6297c797cf5c165cb3df8aebc8835235764c2b200aa21bc",
+          "bytes": 4712
+        }
+      ]
+    },
+    {
+      "name": "camera-cinematography",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/camera-cinematography",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "308c36bb4f06aa2836e397973f12a7b9316a5ff9ef411e832f81df769a1db217",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "1b69e96549bfd667ef6f9a0c300c9ff1ac131b5a8d19e82b6debe4c504689a17",
+          "bytes": 927
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/camera-move-library.md",
+          "sha256": "928db1846e42139845360bc5e6c5f8ec0165445ba15c7a262b01a2e175fcaf5b",
+          "bytes": 355
+        },
+        {
+          "path": "references/dof-guide.md",
+          "sha256": "4824aa3465476b94ea76070e33c4c0ae7d78065f71b4da88517e6fba38995b29",
+          "bytes": 177
+        },
+        {
+          "path": "references/lens-and-composition.md",
+          "sha256": "5d706c214dba9fa7f630f5e0634bb9b93ea76a7c77995d2d95d8633006a78375",
+          "bytes": 326
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "308c36bb4f06aa2836e397973f12a7b9316a5ff9ef411e832f81df769a1db217",
+          "bytes": 3524
+        }
+      ]
+    },
+    {
+      "name": "compositing",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/compositing",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "fff1bf81106615504d2f51281d6290661af12b98e3649375cb0f0af595ce8d94",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "23c48f230a22d05d82031145837d5ffbe19ba84ddff3e142a83d900d1f2cc077",
+          "bytes": 897
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/delivery-outputs.md",
+          "sha256": "9376ba656e36b8cf3d9b3ce09bc4ea357d2b4ef918c86ae06269af24938b0d39",
+          "bytes": 142
+        },
+        {
+          "path": "references/grade-presets.md",
+          "sha256": "b35116d7b8b4d4dfe379fbc7b37ee64b7adc4272a49fe04b7f8ece27261e3183",
+          "bytes": 382
+        },
+        {
+          "path": "references/pass-stack.md",
+          "sha256": "cd94dee28491713a5b08cf36f119586f77296b7b2f764a190bc530f4dba17e3b",
+          "bytes": 181
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "fff1bf81106615504d2f51281d6290661af12b98e3649375cb0f0af595ce8d94",
+          "bytes": 3152
+        }
+      ]
+    },
+    {
+      "name": "geometry-nodes",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/geometry-nodes",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "50ef44029155fca2e49fe6258db5dcd924e48e9d34b70ede0e38dd3a243efee9",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "7923d3ab208cc010f44ff90198070ab6eca9c10636e5103aa94a9de4ac40f435",
+          "bytes": 906
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/building-generators.md",
+          "sha256": "18fbd0a59cfb4fd6bc8b15e838699c389b8db48042145d211559839ea2f3ee83",
+          "bytes": 1090
+        },
+        {
+          "path": "references/scatter-systems.md",
+          "sha256": "e5554a81f75cf9efb14d59d7be204a7e10e9720c9f693777b3c844f8c17a6957",
+          "bytes": 596
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "50ef44029155fca2e49fe6258db5dcd924e48e9d34b70ede0e38dd3a243efee9",
+          "bytes": 4796
+        }
+      ]
+    },
+    {
+      "name": "scene-assembly",
+      "repository": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+      "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/scene-assembly",
+      "license": "MIT",
+      "conditions": [
+        "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+        "Legacy EEVEE settings require API inspection before use"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "d93449cb898cc9e4e0d6f3392fddee19c9f52582a2eebfed2696b9aa12a39525",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "e62f684580e7b13656c8defc0cd5211fd88f8736df1ea2b659f4e901e4c65590",
+          "bytes": 906
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7",
+          "bytes": 1084
+        },
+        {
+          "path": "references/collection-template.md",
+          "sha256": "cac0ee86159b18a1acacfc90d04c16261a5ddbe89dfcae5a813331ae603555e6",
+          "bytes": 201
+        },
+        {
+          "path": "references/linking-overrides.md",
+          "sha256": "dabce0052c44b45b530430577e857f012b5edb22824f04dddd37e8c7aaeff0c1",
+          "bytes": 272
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d93449cb898cc9e4e0d6f3392fddee19c9f52582a2eebfed2696b9aa12a39525",
+          "bytes": 3143
+        }
+      ]
+    },
+    {
+      "name": "playwright-cli",
+      "repository": "microsoft/playwright-cli",
+      "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+      "sourceUrl": "https://github.com/microsoft/playwright-cli/tree/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/skills/playwright-cli",
+      "license": "Apache-2.0",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "1763fed6e8e9c18d6ab33c7e2af02e21ea140e62dfcd3c5f75160c5659ef5f81",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "01b6ca5e72b2fefbacdbb4bb39d4eb2f9068003594f9386db1e2ca6532b7e19a",
+          "bytes": 689
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+          "bytes": 11552
+        },
+        {
+          "path": "references/element-attributes.md",
+          "sha256": "bf19aa4671e0a50a0fefa9c790f39124e803060eefe395042b723c29fcb7faa2",
+          "bytes": 665
+        },
+        {
+          "path": "references/playwright-tests.md",
+          "sha256": "c5b0719fef2cfdff50bd744051b2f9afc119775db4b48e9b2882c1cf3886797c",
+          "bytes": 1690
+        },
+        {
+          "path": "references/pr-attachments.md",
+          "sha256": "24b118e74598be72e73e24fe223d295b9099c85b1860a7c8f6e5690c9038fa2a",
+          "bytes": 2830
+        },
+        {
+          "path": "references/request-mocking.md",
+          "sha256": "659d700e0bdf3aab40ae6cdfc2fc79448e442d60314594b68ebc2e80deb3a16c",
+          "bytes": 3208
+        },
+        {
+          "path": "references/running-code.md",
+          "sha256": "eac97e0b77e723f8b1d7b64f276f92efa72f74453f45a805352d27ea1853a495",
+          "bytes": 5968
+        },
+        {
+          "path": "references/session-management.md",
+          "sha256": "227cb426f0f8aa4421917140dcb7631a621b15181584a38cf5b11ababf895b9e",
+          "bytes": 9262
+        },
+        {
+          "path": "references/storage-state.md",
+          "sha256": "71e90f774b5a7d61367f2336940f30be7c5693d43197b63d1154634b99ae5045",
+          "bytes": 5318
+        },
+        {
+          "path": "references/test-generation.md",
+          "sha256": "b9c5dda349a469b9abf9f10f3787135e6521f433f5743de399a164e14e76f7ce",
+          "bytes": 16072
+        },
+        {
+          "path": "references/tracing.md",
+          "sha256": "4e397e16e6bd92d8696cb815c4ee6dc4ce0be1da9e760e261a9c30b44c7857c7",
+          "bytes": 3608
+        },
+        {
+          "path": "references/video-recording.md",
+          "sha256": "3d20658567df37fdb35139a8a855e3d5595247aa5888daadd8635a1f56fcf5cd",
+          "bytes": 9593
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1763fed6e8e9c18d6ab33c7e2af02e21ea140e62dfcd3c5f75160c5659ef5f81",
+          "bytes": 18932
+        }
+      ]
+    },
+    {
+      "name": "screenshot",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "sourceUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/screenshot",
+      "license": null,
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Windows examples use existing PowerShell 7 without execution-policy bypass",
+        "Windows helper avoids assigning the read-only HOME automatic variable"
+      ],
+      "skillSha256": "ce988353e1f54682c7476632ffbbe841ecfa0d89add7f6b3629437f05934547c",
+      "pythonSyntaxChecked": [
+        "scripts\\take_screenshot.py"
+      ],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "008697783cb02659a1c32164f080e09f3e259df67df3a67d7d0427a81f25cb08",
+          "bytes": 834
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "f29638eb930e27d44846474620b0d817b4b77fb5d09caf27db269463ae45cfa8",
+          "bytes": 273
+        },
+        {
+          "path": "assets/screenshot-small.svg",
+          "sha256": "b0ff24097dfcd889504fab312a0e20d1d79dde0745268647a8cc2471b4baf794",
+          "bytes": 1019
+        },
+        {
+          "path": "assets/screenshot.png",
+          "sha256": "4ff96a476f2a2ac4ca7b626f9d4b78a7aa8cce0219e0688c5f15355513b61b5b",
+          "bytes": 860
+        },
+        {
+          "path": "LICENSE.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+          "bytes": 10776
+        },
+        {
+          "path": "scripts/ensure_macos_permissions.sh",
+          "sha256": "9aa750f1e9592519d6c18b966fd65c1d4108c25bd3471ce625dfafd784856d7f",
+          "bytes": 1702
+        },
+        {
+          "path": "scripts/macos_display_info.swift",
+          "sha256": "0969cfef9c9890c82cae5ad75a6cd40fd56d33b28f27347642ef5e837f18b042",
+          "bytes": 482
+        },
+        {
+          "path": "scripts/macos_permissions.swift",
+          "sha256": "cf110651350e50d600268f0a1a892ac8d662505474b4455cdfde2ac5b5f4aca6",
+          "bytes": 929
+        },
+        {
+          "path": "scripts/macos_window_info.swift",
+          "sha256": "c7faff7913d6072284b7ef1e5d26c524ab861ad32afc0c066f24ba95ae3f3597",
+          "bytes": 3595
+        },
+        {
+          "path": "scripts/take_screenshot.ps1",
+          "sha256": "da339bbb26cac30e56abb811cf7a8092ebe558c45d254b2d1b4f1cf62dbd3484",
+          "bytes": 5152
+        },
+        {
+          "path": "scripts/take_screenshot.py",
+          "sha256": "56eeabe2dac5d23915b9a0fb57a07431fad2d310c5444f60f71f09299899232b",
+          "bytes": 19659
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "ce988353e1f54682c7476632ffbbe841ecfa0d89add7f6b3629437f05934547c",
+          "bytes": 8291
+        }
+      ]
+    },
+    {
+      "name": "transcribe",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "sourceUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe",
+      "license": null,
+      "conditions": [
+        "Optional OpenAI API workflow; SDK/key and authorization for paid use/private upload required before use; no API called"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "41d15b6b90b787cfbf8275ebe458833fedeaa3aab31be38416e84db9d52de84a",
+      "pythonSyntaxChecked": [
+        "scripts\\transcribe_diarize.py"
+      ],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "e7eda799e289132639edbca1675a6245ab70c627116eef498f8df7fb4ca4a5f2",
+          "bytes": 803
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "fe7a20b9c03ce027e2f3023a4fd363c2d958ceeae1b7daaef77d1f6d055d97a4",
+          "bytes": 414
+        },
+        {
+          "path": "assets/transcribe-small.svg",
+          "sha256": "7d67890abf0f145a77f5fb87752bb6337b394fd4e26f5969c57d82d40e369a14",
+          "bytes": 750
+        },
+        {
+          "path": "assets/transcribe.png",
+          "sha256": "0860df58af6b9e58f4445a81baca7bfd94029a447742ae9b9e896e7c5b748688",
+          "bytes": 1288
+        },
+        {
+          "path": "LICENSE.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+          "bytes": 10776
+        },
+        {
+          "path": "references/api.md",
+          "sha256": "a2bf7e59d69aa127b176255c5c01afbafda4e3029b12b4413e75074233ffb36d",
+          "bytes": 457
+        },
+        {
+          "path": "scripts/transcribe_diarize.py",
+          "sha256": "d623b1fed1491b7ca4b7b5b393089165e3581a83d90d5a57868241f1b2a5d951",
+          "bytes": 8684
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "41d15b6b90b787cfbf8275ebe458833fedeaa3aab31be38416e84db9d52de84a",
+          "bytes": 3686
+        }
+      ]
+    },
+    {
+      "name": "cli-anything-audacity",
+      "repository": "HKUDS/CLI-Anything",
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-audacity",
+      "license": "Apache-2.0",
+      "conditions": [
+        "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Corrected copied PDF export example to versioned WAV output without overwrite"
+      ],
+      "skillSha256": "dba211293f9ca0104e785adae5253ed1b170fe4c8c6824f05a4fba1550c58a5b",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "07c69ed03bccf94dcad294454c50430989bd6644bec0c1313875436a184ecb5b",
+          "bytes": 900
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+          "bytes": 11357
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "dba211293f9ca0104e785adae5253ed1b170fe4c8c6824f05a4fba1550c58a5b",
+          "bytes": 6181
+        }
+      ]
+    },
+    {
+      "name": "cli-anything-inkscape",
+      "repository": "HKUDS/CLI-Anything",
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-inkscape",
+      "license": "Apache-2.0",
+      "conditions": [
+        "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Corrected document-info example command group"
+      ],
+      "skillSha256": "1b9535df27e51114e3ba96fd81d9faba7ce21791d720202a586a0e7b11cade99",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "de00ce00ba6f3ea9092cd83bfe0e005c51d94571db07d41be6b2367b359c446c",
+          "bytes": 868
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+          "bytes": 11357
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1b9535df27e51114e3ba96fd81d9faba7ce21791d720202a586a0e7b11cade99",
+          "bytes": 8653
+        }
+      ]
+    },
+    {
+      "name": "cli-anything-kdenlive",
+      "repository": "HKUDS/CLI-Anything",
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-kdenlive",
+      "license": "Apache-2.0",
+      "conditions": [
+        "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Replaced invalid PDF/render example with documented MLT XML export"
+      ],
+      "skillSha256": "872d93f96ba8b4094a5eb0b1634137321f7014c3d490aeedb3ba04934c37c840",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "bfc015f19ea511be70e071ea06b69df6d1037c1b2c142fc79dcb1d05a055df3d",
+          "bytes": 889
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+          "bytes": 11357
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "872d93f96ba8b4094a5eb0b1634137321f7014c3d490aeedb3ba04934c37c840",
+          "bytes": 5975
+        }
+      ]
+    },
+    {
+      "name": "cli-anything-krita",
+      "repository": "HKUDS/CLI-Anything",
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-krita",
+      "license": "Apache-2.0",
+      "conditions": [
+        "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "481c007205e01f0e51b3f9d62a19c7d8d7aead2f2b63644e8d72ebf47ccfe23d",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "ddddf1aaec3e15abd820624999e8024a41b1ee63658686a60a84280403497072",
+          "bytes": 805
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+          "bytes": 11357
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "481c007205e01f0e51b3f9d62a19c7d8d7aead2f2b63644e8d72ebf47ccfe23d",
+          "bytes": 4492
+        }
+      ]
+    },
+    {
+      "name": "cli-anything-obs-studio",
+      "repository": "HKUDS/CLI-Anything",
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-obs-studio",
+      "license": "Apache-2.0",
+      "conditions": [
+        "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+      ],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "9c08794a007a9ce1ee2ea14d72b267cd08aef183276eb12ba431d29a0d3f5dc5",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "b7e94223b39b0777b9d4c3e010955748d2bba97dca755f0776da65b2303ca674",
+          "bytes": 820
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+          "bytes": 11357
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9c08794a007a9ce1ee2ea14d72b267cd08aef183276eb12ba431d29a0d3f5dc5",
+          "bytes": 6253
+        }
+      ]
+    },
+    {
+      "name": "audio-mixing",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/audio-mixing",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "7493776ab5350cf424f31798abd207cef91ba90260dcaf351285c0ad9b95d00a",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "41f35afd140817ab9b98af022a9848fbf4b89e1e3fa35c1b22d3a1073676efb4",
+          "bytes": 713
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7493776ab5350cf424f31798abd207cef91ba90260dcaf351285c0ad9b95d00a",
+          "bytes": 3480
+        }
+      ]
+    },
+    {
+      "name": "captions-subtitles",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/captions-subtitles",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "1ad57dc8458b07b27fbe6af38e58d41e88e4f12c34415fe43c42a14a3b4dbc8a",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "100b4cbaf349a7173c3395590c7190e033c057b68440f8c2f00f2eede14f9843",
+          "bytes": 731
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "1ad57dc8458b07b27fbe6af38e58d41e88e4f12c34415fe43c42a14a3b4dbc8a",
+          "bytes": 5133
+        }
+      ]
+    },
+    {
+      "name": "platform-export",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/platform-export",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Bundled helper resolves explicit Phase 1 executable; exporter refuses overwriting existing files"
+      ],
+      "skillSha256": "626eae8c3880585e32b6885fe310db0b17375eaf802878c4b587925a9ddc6c8d",
+      "pythonSyntaxChecked": [
+        "scripts\\export_platforms.py"
+      ],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "d512c89879210c4c32a14f3afeb5bb0401450e53e76ef368d48e7ce53a8733af",
+          "bytes": 827
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "scripts/export_platforms.py",
+          "sha256": "4841313cc4c7e3d86e3c351b95439b8d395649778fa15c568be4f191490b9d75",
+          "bytes": 4192
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "626eae8c3880585e32b6885fe310db0b17375eaf802878c4b587925a9ddc6c8d",
+          "bytes": 3951
+        }
+      ]
+    },
+    {
+      "name": "video-qa",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/video-qa",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+        "Bundled helper resolves explicit Phase 1 executable; exporter refuses overwriting existing files"
+      ],
+      "skillSha256": "7bf464112e1d8980c01c2512be0b85eca4824db4f512d321d1e2abf148a35422",
+      "pythonSyntaxChecked": [
+        "scripts\\probe.py"
+      ],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "cd1cb11185e3d4324f3578dc8d5f9888204ddd1cb63575215a7ea37c0a731cea",
+          "bytes": 806
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "scripts/probe.py",
+          "sha256": "e27511d743966be975d72ffd2696cb23e489c26006480389759c6a7f10fd8f2e",
+          "bytes": 5451
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7bf464112e1d8980c01c2512be0b85eca4824db4f512d321d1e2abf148a35422",
+          "bytes": 3396
+        }
+      ]
+    },
+    {
+      "name": "thumbnails",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/thumbnails",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "3b89d27065a621b864218cffef6db8eab115f549ebb1b1a23e70c8da9871b7ad",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "75a401daedb8cab9d98d465f62fa0b78cc8c1ac55b631e0a77d17cb3d3c1f4b1",
+          "bytes": 707
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "3b89d27065a621b864218cffef6db8eab115f549ebb1b1a23e70c8da9871b7ad",
+          "bytes": 2814
+        }
+      ]
+    },
+    {
+      "name": "vertical-shorts",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/vertical-shorts",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "7ff7a9b8b3cfa47877e38e47450a9eccaaa42605d5664f41d704dd6b0282cefb",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "1ba8be2c4c1abcc4d6cd285235a44e5d1c714884da27317b1f120b30494f3149",
+          "bytes": 722
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "7ff7a9b8b3cfa47877e38e47450a9eccaaa42605d5664f41d704dd6b0282cefb",
+          "bytes": 3769
+        }
+      ]
+    },
+    {
+      "name": "screen-recording-demos",
+      "repository": "iamaanahmad/agents-video-editing-skills",
+      "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+      "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/screen-recording-demos",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "d9cfbc2c4b9440dac3d50e3991362e3d51b3ebb36003f9234237be88a00a75a5",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "a3c0f5c74cf4ac930650f3fbee10c0fd45d91b554aebed129d3976030b5242c6",
+          "bytes": 743
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60",
+          "bytes": 1097
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "d9cfbc2c4b9440dac3d50e3991362e3d51b3ebb36003f9234237be88a00a75a5",
+          "bytes": 4181
+        }
+      ]
+    },
+    {
+      "name": "ffmpeg",
+      "repository": "n0an/ffmpeg-skill",
+      "commit": "452914a187c31964b42130ce4a0ba409ef64bd45",
+      "sourceUrl": "https://github.com/n0an/ffmpeg-skill/tree/452914a187c31964b42130ce4a0ba409ef64bd45/ffmpeg",
+      "license": "MIT",
+      "conditions": [],
+      "patches": [
+        "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+      ],
+      "skillSha256": "674d213d52a0847399e288746589cd3d4c61832a3768a35516d9b0b1371a0bc0",
+      "pythonSyntaxChecked": [],
+      "files": [
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "7e204427c7f74fefa277a0f63154ac24de3c632841d63bf0217172322b5184fa",
+          "bytes": 637
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "fe5037758268af91e8eb628ebb9c6f2ca4a8d665ad1bea40e2e77c1087f8833d",
+          "bytes": 260
+        },
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "ea534a998ff03e223970c66543923c86800cd75d8415230000236fba047cd3d0",
+          "bytes": 1072
+        },
+        {
+          "path": "references/advanced-editing.md",
+          "sha256": "fe0374e9232a393d7f02c6d3c2907df186cf426a5e865c1ea8d9529c4ad27ff8",
+          "bytes": 10276
+        },
+        {
+          "path": "references/asset-generation.md",
+          "sha256": "cce7c2abb1353957df9bb6d0efd7bc86d5aa2c9cdc6d01c5615b496e951dd932",
+          "bytes": 7577
+        },
+        {
+          "path": "references/audio-processing.md",
+          "sha256": "cfe018049d7dfab497fa1d6a9a73d47dfa4e90e458e0b7449177b3e8c1dccc47",
+          "bytes": 4049
+        },
+        {
+          "path": "references/encoding-and-tuning.md",
+          "sha256": "ee131249b8d58f8d82b26880d36dfc2cc42cc72ec634170ef6dcf5b2715ab0cd",
+          "bytes": 7486
+        },
+        {
+          "path": "references/glossary.md",
+          "sha256": "3ea5aae375e7e58eaab08df4003e55dab3a3011a66dca4d5d3d4d60a5bf3b177",
+          "bytes": 6054
+        },
+        {
+          "path": "references/simple-editing.md",
+          "sha256": "d191a21b54764fb70d70f0febc9bff262e1f5789777c90a52555355faee82264",
+          "bytes": 3693
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "674d213d52a0847399e288746589cd3d4c61832a3768a35516d9b0b1371a0bc0",
+          "bytes": 8188
+        }
+      ]
+    }
+  ],
+  "sharedReferences": [
+    {
+      "path": "references\\asset-pipeline.md",
+      "sha256": "2931064fd43dec454c6d072e0e0a02a58ceb240ce023708c277fdf7da6a0475a"
+    },
+    {
+      "path": "references\\mcp-integration.md",
+      "sha256": "7046333c1e7f2a00452ee9dceb50c92e2ab93e6e2457b629482477fe00a47cb7"
+    },
+    {
+      "path": "references\\mcp-tools.md",
+      "sha256": "88d676455721d9ebc61612b490f1fdea3d83d1949be2c440a01d401c141ca761"
+    },
+    {
+      "path": "references\\naming-conventions.md",
+      "sha256": "3573b3dfecf813c18821922c62e815d9969a0c68349813769a7c3f526aafb3e5"
+    },
+    {
+      "path": "references\\polycount-budgets.md",
+      "sha256": "7745680c18fdc83ef06698b590c6af442a604766186a49a14861fa8d487a0a75"
+    },
+    {
+      "path": "references\\reference-analysis-template.md",
+      "sha256": "757ea985ff38840b2c734d44b4c6cdaed38840271a794b393c2a5e8e950f253c"
+    },
+    {
+      "path": "references\\reference-image-match.md",
+      "sha256": "92a19a52b533fc8b1e52d11be9fdd73d7f46e6cdf2811aca93f37f12d91eeae3"
+    },
+    {
+      "path": "references\\validation-checklist.md",
+      "sha256": "f865c62f1ac66881d67734bd72849d26f81fbeced5bc0bfd1e7b9506a8baf148"
+    },
+    {
+      "path": "references\\visual-match-checklist.md",
+      "sha256": "b01da34034e1f289ad4d01e463fb8cf757323b368f9ba346c00c09be1f6bfa5a"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "EL4CTEO/blender-skills",
+      "reason": "Current core targets Blender 5.2/5.3, incompatible with preserved 4.5.18 target"
+    },
+    {
+      "source": "kajisho5/ffmpeg-skill",
+      "reason": "Guide requires a separate ffmpeg-skill runtime and tells agents to omit independent probing/verification; native FFmpeg recipe skill selected instead"
+    },
+    {
+      "source": "kajisho5/blender-skill",
+      "reason": "Smaller overlapping toolkit; broader established Blender knowledge collection selected"
+    },
+    {
+      "source": "arjun988/blender-skills / director, game genres and niche style packs",
+      "reason": "Core production, animation and scene skills selected; orchestration and unrelated game-genre packs omitted"
+    },
+    {
+      "source": "Three.js WebXR, Rapier physics and React Three Fiber",
+      "reason": "Additional hardware/framework/runtime prerequisites outside this workstation baseline"
+    },
+    {
+      "source": "ComfyUI, AudioCraft, Demucs and diffusion/model skills",
+      "reason": "Uninstalled ML runtimes, hardware restrictions and unnecessary model/tool downloads"
+    },
+    {
+      "source": "Already installed HyperFrames, ImageGen, Sound, Canva, Figma and core GSAP/Three.js guides",
+      "reason": "Existing guides retained; no duplicates or upgrades"
+    }
+  ]
+}

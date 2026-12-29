@@ -1,0 +1,16 @@
+{
+  "name": "threejs-asset-pipeline",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-asset-pipeline",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-asset-pipeline",
+  "upstreamSkillSha256": "96ce915761a3d730bc0f66adce590909816d70ac8eceb16f66517796e8feb485",
+  "conditions": [
+    "gltf-transform optional CLI not installed; use only after separate runtime review"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "d57b06d074d5898025c574830c71afdbc928b4d1bb8185f97daf9773ac5d58b2",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

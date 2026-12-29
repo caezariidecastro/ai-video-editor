@@ -1,0 +1,14 @@
+{
+  "name": "threejs-textures",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-textures",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-textures",
+  "upstreamSkillSha256": "d0e393ffa25740a1356bca66c9f60d6978945d7b5f9efa6865e6efecf06d6f61",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "49aefd10214a6beceae5a895e8b951de7d2ee2eaa736cf0a4143ca4a50387368",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

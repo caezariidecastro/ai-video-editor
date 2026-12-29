@@ -1,0 +1,17 @@
+{
+  "name": "cli-anything-audacity",
+  "repository": "HKUDS/CLI-Anything",
+  "path": "skills/cli-anything-audacity",
+  "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+  "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-audacity",
+  "upstreamSkillSha256": "2d3c1876adf8465b7ce4138b12de5d95c40454ad7ac16da651a6ebab1ce2af6a",
+  "conditions": [
+    "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+    "Corrected copied PDF export example to versioned WAV output without overwrite"
+  ],
+  "installedSkillSha256": "dba211293f9ca0104e785adae5253ed1b170fe4c8c6824f05a4fba1550c58a5b",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

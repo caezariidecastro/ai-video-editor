@@ -1,0 +1,24 @@
+{
+  "name": "viral-hooks",
+  "repository": "artemnovitckii/content-skills",
+  "path": "viral-hooks",
+  "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656",
+  "license": "MIT",
+  "stars": 292,
+  "starsObservedAt": "2026-12-29T18:02:57.1332353+08:00",
+  "archiveSha256": "55A1CA060DCD0989EBBF53CAD7C906F1A232875D70CDE30B47A1CBFDFBD11DF4",
+  "upstreamSkillSha256": "5e93b14fc8f3355cd0b58098d0a6c5c6e20f794c54477088e2b5106203a87faa",
+  "sourceUrl": "https://github.com/artemnovitckii/content-skills/tree/1c6e909c975b15d80f6ffcb0e2b60904b7da6656/viral-hooks",
+  "pythonFilesParsed": 0,
+  "upstreamFiles": [
+    {
+      "path": "SKILL.md",
+      "sha256": "5e93b14fc8f3355cd0b58098d0a6c5c6e20f794c54477088e2b5106203a87faa"
+    }
+  ],
+  "installedSkillSha256": "3c2d71eb7bb130631ed2aa4ddac42885c605173bf9d92b180577cde2fc5989ab",
+  "installedAt": "2026-12-29T10:53:31.644555+00:00",
+  "patches": [
+    "Added local scope, evidence and compatibility note before upstream instructions"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "lookdev",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/lookdev",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/lookdev",
+  "upstreamSkillSha256": "7eb0de0bebf2c3235f46272f93aafc66c72b10493e0e84d42a5cb7c79395e6ce",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "c8d5cb8294e6fb378ccb9f72a70bc9a374ecb46b8a7e111e911227ff938a7d21",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

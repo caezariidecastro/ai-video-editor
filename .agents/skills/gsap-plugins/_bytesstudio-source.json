@@ -1,0 +1,14 @@
+{
+  "name": "gsap-plugins",
+  "repository": "greensock/gsap-skills",
+  "path": "skills/gsap-plugins",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-plugins",
+  "upstreamSkillSha256": "5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "9272a4e1481e1c2dd428791641389f562bdd8c1b5860cacf04dfe043bcb16cf3",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

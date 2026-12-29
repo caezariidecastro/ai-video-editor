@@ -1,0 +1,14 @@
+{
+  "name": "gsap-scrolltrigger",
+  "repository": "greensock/gsap-skills",
+  "path": "skills/gsap-scrolltrigger",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger",
+  "upstreamSkillSha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "e8b153ccbca4c659a95fc475fb4d5a8fe16a7ef1775f0a762d6490985889b18e",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

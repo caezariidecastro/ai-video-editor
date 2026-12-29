@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T14:09:50.3349504+08:00",
+  "scope": "Phase 2 core installation",
+  "hardware": {
+    "instructions": "SSE4.2; no AVX/AVX2",
+    "vramMiB": 8192,
+    "computeCapability": "5.2",
+    "cpu": "Intel Pentium Gold G6405",
+    "logicalProcessors": 4,
+    "gpu": "Quadro M4000",
+    "physicalCores": 2,
+    "memoryGiB": 16
+  },
+  "components": [
+    {
+      "component": "Blender",
+      "version": "4.5.18 LTS",
+      "executable": "C:\\BytesStudio\\tools\\blender\\blender-4.5.18-windows-x64\\blender.exe",
+      "distributionUrl": "https://download.blender.org/release/Blender4.5/blender-4.5.18-windows-x64.zip",
+      "integrity": {
+        "expected": "a30713554b8fe83e92114d7792a75cbc5204333b6edd886852c82195572a6c34",
+        "algorithm": "SHA256",
+        "executable": "8959B9801E03F57181DF777B851119C82259820BC765E43754BFFB0468B4254F",
+        "actual": "A30713554B8FE83E92114D7792A75CBC5204333B6EDD886852C82195572A6C34"
+      },
+      "installationMethod": "Existing portable installation matched to verified vendor ZIP; no reinstall",
+      "verificationStatus": "pass",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "EEVEE and embedded Python passed on SSE4.2 without AVX, Maxwell 5.2. Two physical CPU cores remain below published four-core minimum. Cycles CPU/CUDA deferred to Phase 4.",
+      "details": {
+        "python": "3.11.15",
+        "evidence": "reports/phase-2/install-latest.json; reports/phase-2/verify-latest.json",
+        "checksumManifestUrl": "https://download.blender.org/release/Blender4.5/blender-4.5.18.sha256"
+      }
+    },
+    {
+      "component": "@playwright/cli",
+      "version": "0.1.27",
+      "executable": "C:\\BytesStudio/node_modules/@playwright/cli/playwright-cli.js",
+      "distributionUrl": "https://registry.npmjs.org/@playwright/cli/-/cli-0.1.27.tgz",
+      "integrity": {
+        "expected": "sha512-DME+yOl1kdojXje+0sOSUUNaH+/tcRD2mfOCpvS1S0vgRf+UMuq4u8phMCUUNLcfEk/S1e+Ho47S8y4OUgFm5Q==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-DME+yOl1kdojXje+0sOSUUNaH+/tcRD2mfOCpvS1S0vgRf+UMuq4u8phMCUUNLcfEk/S1e+Ho47S8y4OUgFm5Q=="
+      },
+      "installationMethod": "npm exact local development dependency",
+      "verificationStatus": "verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": {
+          "node": ">=20"
+        },
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "playwright",
+      "version": "1.67.0-alpha-2026-12-17",
+      "executable": "C:\\BytesStudio/node_modules/playwright",
+      "distributionUrl": "https://registry.npmjs.org/playwright/-/playwright-1.67.0-alpha-2026-12-17.tgz",
+      "integrity": {
+        "expected": "sha512-jj00ij7YPDBogv8AoxQwwf88fpXatfeDM/BJ3D7u+9i9/jQzvKJVvdqh7a8O7yQqmS2YpthvQRnwX2NPIKaYng==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-jj00ij7YPDBogv8AoxQwwf88fpXatfeDM/BJ3D7u+9i9/jQzvKJVvdqh7a8O7yQqmS2YpthvQRnwX2NPIKaYng=="
+      },
+      "installationMethod": "npm exact local development dependency",
+      "verificationStatus": "installed dependency; CLI version passed; standalone browser automation untested",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": {
+          "node": ">=20"
+        },
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "playwright-core",
+      "version": "1.67.0-alpha-2026-12-17",
+      "executable": "C:\\BytesStudio/node_modules/playwright-core",
+      "distributionUrl": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.67.0-alpha-2026-12-17.tgz",
+      "integrity": {
+        "expected": "sha512-LymChEMSLzy078m76/4pJppfkzZvLmxzh/B0HGxWD/c5sKZgFidW+FWrKTZLhgws1l+83xIWSbbBuKeoZ9bzgA==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-LymChEMSLzy078m76/4pJppfkzZvLmxzh/B0HGxWD/c5sKZgFidW+FWrKTZLhgws1l+83xIWSbbBuKeoZ9bzgA=="
+      },
+      "installationMethod": "npm exact local development dependency",
+      "verificationStatus": "installed dependency; CLI version passed; standalone browser automation untested",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": {
+          "node": ">=20"
+        },
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "hyperframes",
+      "version": "0.10.81",
+      "executable": "C:\\BytesStudio/node_modules/hyperframes/bin/hyperframes.mjs",
+      "distributionUrl": "https://registry.npmjs.org/hyperframes/-/hyperframes-0.10.81.tgz",
+      "integrity": {
+        "expected": "sha512-uW2zfyerMzs4Qc3vp1ExfBRqVX5BfZiYKpMMKefIdCnUSrShOyNvYTI6oWQY+d38/iXQY/Xem+tzJjl+Bcu5pw==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-uW2zfyerMzs4Qc3vp1ExfBRqVX5BfZiYKpMMKefIdCnUSrShOyNvYTI6oWQY+d38/iXQY/Xem+tzJjl+Bcu5pw=="
+      },
+      "installationMethod": "reused existing npm lockfile dependency",
+      "verificationStatus": "verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": {
+          "node": ">=22.19.0"
+        },
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "gsap",
+      "version": "3.15.1",
+      "executable": "C:\\BytesStudio/node_modules/gsap",
+      "distributionUrl": "https://registry.npmjs.org/gsap/-/gsap-3.15.1.tgz",
+      "integrity": {
+        "expected": "sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg=="
+      },
+      "installationMethod": "reused existing npm lockfile dependency",
+      "verificationStatus": "verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": null,
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "three",
+      "version": "0.188.0",
+      "executable": "C:\\BytesStudio/node_modules/three",
+      "distributionUrl": "https://registry.npmjs.org/three/-/three-0.188.0.tgz",
+      "integrity": {
+        "expected": "sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==",
+        "algorithm": "npm SRI",
+        "validation": "npm performs tarball integrity verification; independently computed tarball checksum not reacquired",
+        "recordedLockfileSRI": "sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg=="
+      },
+      "installationMethod": "reused existing npm lockfile dependency",
+      "verificationStatus": "installed; fresh Three.js workload deferred to Phase 3",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Node 26.15.1 reused. No browser packages downloaded. One HyperFrames worker, software browser graphics.",
+      "details": {
+        "nodeEngine": null,
+        "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      }
+    },
+    {
+      "component": "FFmpeg",
+      "version": "8.0.1-full_build-www.gyan.dev",
+      "executable": "C:\\BytesStudio\\tools\\ffmpeg\\ffmpeg-8.0.1-full_build\\bin\\ffmpeg.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": "74db6c184a03dba2bdfe23e1a1f41cf5a8385bc1de6a7a1b26db1dc541abef93",
+        "algorithm": "SHA256 executable",
+        "actual": "74DB6C184A03DBA2BDFE23E1A1F41CF5A8385BC1DE6A7A1B26DB1DC541ABEF93"
+      },
+      "installationMethod": "Reused exact Phase 1 portable binary; original distribution URL not reverified",
+      "verificationStatus": "verified encode/probe/decode",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "H.264 NVENC and HEVC NVENC Main yuv420p 8-bit passed; libx264 passed. HEVC 10-bit and AV1 NVENC unsupported on Maxwell.",
+      "details": {}
+    },
+    {
+      "component": "FFprobe",
+      "version": "8.0.1-full_build-www.gyan.dev",
+      "executable": "C:\\BytesStudio\\tools\\ffmpeg\\ffmpeg-8.0.1-full_build\\bin\\ffprobe.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": "55bb6c6289367ae2383efa86b26bf2596f8adb72ac747360eb13df162354161c",
+        "algorithm": "SHA256 executable",
+        "actual": "55BB6C6289367AE2383EFA86B26BF2596F8ADB72AC747360EB13DF162354161C"
+      },
+      "installationMethod": "Reused exact Phase 1 portable binary; original distribution URL not reverified",
+      "verificationStatus": "verified encode/probe/decode",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "H.264 NVENC and HEVC NVENC Main yuv420p 8-bit passed; libx264 passed. HEVC 10-bit and AV1 NVENC unsupported on Maxwell.",
+      "details": {}
+    },
+    {
+      "component": "PowerShell",
+      "version": "7.7.1",
+      "executable": "C:\\Program Files\\WindowsApps\\Microsoft.PowerShell_7.7.1.0_x64__8wekyb3d8bbwe\\pwsh.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "1D95A10B09D3D2DE2AFBD95B2094A7DE1C4C7196381B73C4A47CB3338109861D"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "VSCode",
+      "version": "1.151.1",
+      "executable": "C:\\Users\\Admin\\AppData\\Local/Programs/Microsoft VS Code/Code.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "687DF4B5CB1BA3858099DBEABE15E1B2B564CEAE2B9533C59FCC709AA5B6806F"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "Git",
+      "version": "2.56.1.windows.2",
+      "executable": "C:/Program Files/Git/cmd/git.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "EB67DCD0F977339831558D5CBD0E8896C3B3B78EEF50F707DF403830E2C6E696"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "Node",
+      "version": "26.15.1",
+      "executable": "C:/Program Files/nodejs/node.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "B1ACE379282A421FDD144E7B4B6870BEC23DABA268F8919E3405B307D7C5500E"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "uv",
+      "version": "0.14.0",
+      "executable": "C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe\\uv.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "6F6A56CA3972FB9CEE588969BB47AE8578C8A19E484EB3CB6BEA3AEACA8F4646"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "Codex",
+      "version": "0.180.0",
+      "executable": "C:\\Users\\Admin\\AppData\\Local/Programs/OpenAI/Codex/bin/codex.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "1CED3037C27AB68BD7E53E7EF5801293FEA743EC7474B6318D2788C8D0BBF9A2"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "npm",
+      "version": "11.21.3",
+      "executable": "C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "3CE7CBA6F5128DD5F54C98B6A5036B0F850496878CC2E21044B675FE3C594E3E"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "Python",
+      "version": "3.11.9",
+      "executable": "C:/Users/Admin/AppData/Local/Programs/Python/Python311/python.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "version command; publisher checksum not reacquired for preserved installation",
+        "actual": "5F7B89A612C9B8AF1D6456CDFCD1DBE5CA630849E79AEBCED9BEE9A6694952EC"
+      },
+      "installationMethod": "Reused Phase 1 installation; no download or upgrade",
+      "verificationStatus": "version/launch verified",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Works on observed x64 SSE4.2 host; no AVX or CUDA dependency asserted.",
+      "details": {}
+    },
+    {
+      "component": "Kdenlive",
+      "version": "26.12.0",
+      "executable": "C:\\Users\\Admin\\AppData\\Local/Programs/Kdenlive/bin/kdenlive.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "installed application registry metadata",
+        "actual": "4352F339E890CD8483F575292A8FF5FFBF3FD99C6AE51CB9B81C1D579CCE1A8B"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "bundled MLT render passed; editor roundtrip pending",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "Audacity",
+      "version": "4.0.2",
+      "executable": "C:/Program Files/Audacity 4/bin/Audacity4.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "executable ProductVersion",
+        "actual": "F50633104BFF80AF7C774CB2BF9EE3D6833AB6CDCCDD830A0456637AC2EE17CB"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "pending manual workflow",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "Inkscape",
+      "version": "1.4.4",
+      "executable": "C:/Program Files/Inkscape/bin/inkscape.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "executable ProductVersion",
+        "actual": "19DE9E238422E012BC37B86BFF89639515124452845F9A35CF5FC52474909D7C"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "SVG-to-PNG export passed",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "Krita",
+      "version": "5.3.5 (git 1706bc8)",
+      "executable": "C:/Program Files/Krita (x64)/bin/krita.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "executable ProductVersion",
+        "actual": "451CB0049FE450BA2165310162D5298B64BF89E0AC624388809278E5376D3C47"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "pending manual workflow",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "OBS",
+      "version": "33.0.3",
+      "executable": "C:/Program Files/obs-studio/bin/64bit/obs64.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "executable ProductVersion",
+        "actual": "800924D5A9300FF6F0DE227CD870BBAC86790AF5E93899D6740928E2013A359B"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "pending manual workflow",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "VLC",
+      "version": "3,0,24,0",
+      "executable": "C:/Program Files/VideoLAN/VLC/vlc.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "expected": null,
+        "algorithm": "SHA256 local identity only",
+        "validation": "executable ProductVersion",
+        "actual": "63D0D02DF6E466D642B824DC66BE6B5A134BF98B26747FFAC8EC0D879DC180D7"
+      },
+      "installationMethod": "Reused existing desktop installation",
+      "verificationStatus": "synthetic WAV decode/export passed; interactive video playback untested",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Executable discovery is not production workflow completion; see precise manual checks in phase-2-report.md.",
+      "details": {}
+    },
+    {
+      "component": "HyperFrames browser (existing Chrome)",
+      "version": "159.0.8154.113",
+      "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "distributionUrl": null,
+      "integrity": {
+        "actual": "15462C6D9BFD83F047F47944637C605A0493E0DD973007D936A36678D6C001D4",
+        "algorithm": "SHA256 local identity only"
+      },
+      "installationMethod": "Reused configured browser; bundled pinned browser untouched",
+      "verificationStatus": "browser check and 3 s render passed",
+      "lastVerificationDate": "2026-12-29T14:09:50.3349504+08:00",
+      "hardwareCompatibilityNotes": "Software graphics, one worker; browser auto-updates can change pixels; revalidate after browser update.",
+      "details": {}
+    }
+  ],
+  "notes": "Null distribution URLs/checksums mean not reacquired for a preserved installation, never a verified vendor checksum claim."
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "versionSource": "config/dependencies.lock.json",
+  "packages": [
+    { "component": "PowerShell", "id": "Microsoft.PowerShell", "command": "pwsh.exe", "paths": ["%ProgramFiles%/PowerShell/7/pwsh.exe", "%ProgramFiles%/WindowsApps/Microsoft.PowerShell_*_x64__*/pwsh.exe"] },
+    { "component": "Git", "id": "Git.Git", "command": "git.exe", "paths": ["%ProgramFiles%/Git/cmd/git.exe", "%LOCALAPPDATA%/Programs/Git/cmd/git.exe"] },
+    { "component": "Node", "id": "OpenJS.NodeJS.LTS", "command": "node.exe", "paths": ["%ProgramFiles%/nodejs/node.exe"] },
+    { "component": "Python", "id": "Python.Python.3.11", "command": "", "paths": ["%LOCALAPPDATA%/Programs/Python/Python311/python.exe", "%ProgramFiles%/Python311/python.exe"] },
+    { "component": "uv", "id": "astral-sh.uv", "command": "uv.exe", "paths": ["%LOCALAPPDATA%/Microsoft/WinGet/Packages/astral-sh.uv_*/uv.exe", "%USERPROFILE%/.local/bin/uv.exe"] },
+    { "component": "Codex", "id": "OpenAI.Codex", "command": "codex.exe", "paths": ["%LOCALAPPDATA%/Programs/OpenAI/Codex/bin/codex.exe"] },
+    { "component": "VSCode", "id": "Microsoft.VisualStudioCode", "command": "", "paths": ["%LOCALAPPDATA%/Programs/Microsoft VS Code/Code.exe", "%ProgramFiles%/Microsoft VS Code/Code.exe"] },
+    { "component": "Kdenlive", "id": "KDE.Kdenlive", "command": "", "paths": ["%LOCALAPPDATA%/Programs/Kdenlive/bin/kdenlive.exe", "%ProgramFiles%/kdenlive/bin/kdenlive.exe"] },
+    { "component": "Audacity", "id": "Audacity.Audacity", "command": "", "paths": ["%ProgramFiles%/Audacity 4/bin/Audacity4.exe", "%ProgramFiles%/Audacity/Audacity.exe", "%LOCALAPPDATA%/Programs/Audacity/Audacity.exe"] },
+    { "component": "Inkscape", "id": "Inkscape.Inkscape", "command": "", "paths": ["%ProgramFiles%/Inkscape/bin/inkscape.exe", "%LOCALAPPDATA%/Programs/Inkscape/bin/inkscape.exe"] },
+    { "component": "Krita", "id": "KDE.Krita", "command": "", "paths": ["%ProgramFiles%/Krita (x64)/bin/krita.exe", "%LOCALAPPDATA%/Programs/Krita (x64)/bin/krita.exe"] },
+    { "component": "OBS", "id": "OBSProject.OBSStudio", "command": "", "paths": ["%ProgramFiles%/obs-studio/bin/64bit/obs64.exe"] },
+    { "component": "VLC", "id": "VideoLAN.VLC", "command": "", "paths": ["%ProgramFiles%/VideoLAN/VLC/vlc.exe"] },
+    { "component": "HyperFrames browser (existing Chrome)", "id": "Google.Chrome", "command": "", "paths": ["%ProgramFiles%/Google/Chrome/Application/chrome.exe", "%LOCALAPPDATA%/Google/Chrome/Application/chrome.exe"] }
+  ],
+  "portable": [
+    {
+      "name": "FFmpeg / FFprobe",
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/8.0.1/ffmpeg-8.0.1-full_build.zip",
+      "archiveSha256": "467cde100a47ed4b03a897988aeb4a296890c1e2b2d2864204657d002bc5fb90",
+      "folder": "ffmpeg-8.0.1-full_build",
+      "destination": "tools/ffmpeg",
+      "binaries": [
+        { "path": "bin/ffmpeg.exe", "sha256": "74db6c184a03dba2bdfe23e1a1f41cf5a8385bc1de6a7a1b26db1dc541abef93" },
+        { "path": "bin/ffprobe.exe", "sha256": "55bb6c6289367ae2383efa86b26bf2596f8adb72ac747360eb13df162354161c" }
+      ]
+    },
+    {
+      "name": "Blender",
+      "url": "https://download.blender.org/release/Blender4.5/blender-4.5.18-windows-x64.zip",
+      "archiveSha256": "a30713554b8fe83e92114d7792a75cbc5204333b6edd886852c82195572a6c34",
+      "folder": "blender-4.5.18-windows-x64",
+      "destination": "tools/blender",
+      "binaries": [
+        { "path": "blender.exe", "sha256": "8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f" }
+      ]
+    }
+  ]
+}

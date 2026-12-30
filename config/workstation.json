@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "auditDate": "2026-12-29",
+  "timeZone": "Asia/Manila",
+  "platform": {
+    "os": "Windows 11 Pro",
+    "displayVersion": "26H2",
+    "build": "26300.10251",
+    "architecture": "x64",
+    "cpu": {
+      "model": "Intel Pentium Gold G6405",
+      "physicalCores": 2,
+      "logicalProcessors": 4,
+      "instructionSets": {
+        "sse41": true,
+        "sse42": true,
+        "avx": false,
+        "avx2": false,
+        "avx512f": false
+      }
+    },
+    "memory": {
+      "installedBytes": 17179869184,
+      "osVisibleKiB": 16611340,
+      "freeAtAuditKiB": 6819880
+    },
+    "gpu": {
+      "expectedModel": "NVIDIA Quadro P4000",
+      "model": "NVIDIA Quadro M4000",
+      "architecture": "Maxwell",
+      "computeCapability": "5.2",
+      "vramMiB": 8192,
+      "freeVramAtAuditMiB": 8133,
+      "driverVersion": "582.99",
+      "driverModel": "WDDM",
+      "driverReportedCudaVersion": "13.0",
+      "cudaToolkitDetected": false,
+      "verifiedAiGpuArchitectures": []
+    }
+  },
+  "storage": {
+    "workspace": "C:/BytesStudio",
+    "systemVolume": "C:/",
+    "fileSystem": "NTFS",
+    "totalBytes": 254907506688,
+    "freeAtAuditBytes": 72235302912,
+    "cacheDirectory": "cache",
+    "workingDirectory": "working",
+    "modelsDirectory": "models",
+    "minFreeSpaceGiB": 20,
+    "archive": {
+      "configuredPath": "Y:/BytesStudio",
+      "availableAtAudit": false,
+      "enabled": false
+    }
+  },
+  "tools": {
+    "git": "2.56.1.windows.2",
+    "powerShell": "7.7.1",
+    "vsCode": "1.151.1",
+    "winget": "1.30.320",
+    "node": "26.15.1",
+    "nodeLts": "Lithium",
+    "npm": "11.21.3",
+    "python": {
+      "projectVersion": "3.11.9",
+      "managedPatchCandidate": "3.11.18",
+      "launcherSelector": "-3.11",
+      "otherDetectedVersions": [
+        "3.13.18"
+      ],
+      "projectEnvironmentsDetected": []
+    },
+    "uv": "0.14.0",
+    "codex": "0.180.0",
+    "ffmpeg": {
+      "version": "8.0.1-full_build-www.gyan.dev",
+      "path": "tools/ffmpeg/ffmpeg-8.0.1-full_build/bin/ffmpeg.exe",
+      "ffprobePath": "tools/ffmpeg/ffmpeg-8.0.1-full_build/bin/ffprobe.exe",
+      "ffmpegSha256": "74db6c184a03dba2bdfe23e1a1f41cf5a8385bc1de6a7a1b26db1dc541abef93",
+      "ffprobeSha256": "55bb6c6289367ae2383efa86b26bf2596f8adb72ac747360eb13df162354161c",
+      "verifiedEncoders": [
+        "h264_nvenc",
+        "hevc_nvenc",
+        "libx264"
+      ],
+      "defaultVideoCodec": "h264_nvenc",
+      "fallbackVideoCodec": "libx264",
+      "defaultPixelFormat": "yuv420p"
+    },
+    "blender": {
+      "installedVersion": "4.5.18",
+      "targetVersion": "4.5.18",
+      "path": "tools/blender/blender-4.5.18-windows-x64/blender.exe",
+      "meetsPublishedCpuCoreMinimum": false,
+      "eeveeVerified": true,
+      "cyclesCudaVerified": false,
+      "cyclesCpuVerified": false,
+      "embeddedPythonVersion": "3.11.15"
+    },
+    "hyperframes": {
+      "version": "0.10.81",
+      "cliPath": "node_modules/hyperframes/bin/hyperframes.mjs",
+      "minNodeVersion": "22.19.0",
+      "browserPath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+      "browserVersionAtAudit": "159.0.8154.113",
+      "doctorRenderReady": true,
+      "renderVerified": true,
+      "gsapVersion": "3.15.1",
+      "threeVersion": "0.188.0",
+      "playwrightCliVersion": "0.1.27"
+    }
+  },
+  "rendering": {
+    "maxConcurrentJobs": 1,
+    "initialBrowserWorkers": 1,
+    "defaultBlenderEngine": "BLENDER_EEVEE",
+    "fallbackBlenderEngine": "CYCLES",
+    "fallbackBlenderDevice": "CPU",
+    "outputPresets": {
+      "preview": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30
+      },
+      "standard": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30
+      },
+      "cinematic": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "vertical": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "square": {
+        "width": 1080,
+        "height": 1080,
+        "fps": 30
+      },
+      "archive": {
+        "format": "png-sequence",
+        "fpsSource": "project"
+      }
+    }
+  },
+  "ai": {
+    "localSpeechDevice": "cpu",
+    "transcriptionComputeType": "int8",
+    "initialTranscriptionModel": "base",
+    "enableAiGpu": false,
+    "enablePaidServices": false
+  },
+  "phase2": {
+    "lastVerification": "2026-12-29T14:09:50.3349504+08:00",
+    "status": "automated core verified; manual desktop verification pending",
+    "automatedChecksPassed": true,
+    "pendingManualCount": 5,
+    "dependencyManifest": "config/dependencies.lock.json",
+    "report": "documentation/phase-2-report.md",
+    "nasAvailableAtVerification": true,
+    "environmentScope": "process activation only; no machine/user PATH mutation"
+  }
+}

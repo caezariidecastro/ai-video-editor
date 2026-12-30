@@ -1,0 +1,16 @@
+{
+  "name": "gsap-react",
+  "repository": "greensock/gsap-skills",
+  "path": "skills/gsap-react",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "sourceUrl": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react",
+  "upstreamSkillSha256": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74",
+  "conditions": [
+    "Framework-specific examples apply only to projects using that framework; no React/Vue/Svelte dependency installed"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "edb95866fa7eb93130771c65f04564cc08fe01c09e37716b0f19f8f5c3969653",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

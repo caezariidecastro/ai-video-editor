@@ -1,0 +1,31 @@
+﻿{
+  "workstation": {
+    "name": "BytesStudio-01",
+    "role": "animation-renderer"
+  },
+  "storage": {
+    "local": "C:/BytesStudio",
+    "shared": "Y:/BytesStudio",
+    "cache": "C:/BytesStudio/cache",
+    "working": "C:/BytesStudio/working",
+    "models": "C:/BytesStudio/models",
+    "projects": "Y:/BytesStudio/projects",
+    "assets": "Y:/BytesStudio/assets",
+    "characters": "Y:/BytesStudio/characters",
+    "environments": "Y:/BytesStudio/environments",
+    "motions": "Y:/BytesStudio/motions",
+    "templates": "Y:/BytesStudio/templates",
+    "exports": "Y:/BytesStudio/exports",
+    "archive": "Y:/BytesStudio/archive"
+  },
+  "rendering": {
+    "renderLocally": true,
+    "syncCompletedRenders": true,
+    "maxConcurrentJobs": 1,
+    "previewWidth": 960,
+    "previewHeight": 540,
+    "outputWidth": 1920,
+    "outputHeight": 1080,
+    "fps": 24
+  }
+}

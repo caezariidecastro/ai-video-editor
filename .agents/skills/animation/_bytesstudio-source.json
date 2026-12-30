@@ -1,0 +1,17 @@
+{
+  "name": "animation",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/animation",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/animation",
+  "upstreamSkillSha256": "a7c5fcef13d4f68c017a3f5052194cea3b359e38fb0807eb308f8075b1f398d6",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "f9a5d1a4c3be58e625594fc74144a77b6bd73a71b47605dd7b9aa894d931c58e",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

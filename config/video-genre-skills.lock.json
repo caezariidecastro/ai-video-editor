@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "extension": "video-genre-themes",
+  "observedAt": "2026-12-30T09:32:59.387Z",
+  "audienceScope": "Broad YouTube and short-form viewers; not a global popularity ranking",
+  "skills": [
+    {
+      "name": "genre-craft",
+      "origin": "upstream-with-local-adapter",
+      "installedSkillSha256": "db892355153b41e440cc4a9422a7928d46ce9f96dba83da4df01d922676618cb",
+      "files": [
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "1c8c7a7b5bef62874f510f603f02ada40f5880668e8983d2fc7d1150b4318226",
+          "bytes": 1072
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "db892355153b41e440cc4a9422a7928d46ce9f96dba83da4df01d922676618cb",
+          "bytes": 2808
+        },
+        {
+          "path": "_bytesstudio-source.json",
+          "sha256": "227b4afbc58f91cbc4816e7bdb15105470e392d134b5214248399ba60f66ba50",
+          "bytes": 2500
+        },
+        {
+          "path": "references/bytesstudio-video-adapter.md",
+          "sha256": "67cfcde76ef5cd6ec98578bf311005e23a5e36ac1984ac121ac3ac8f3befa934",
+          "bytes": 2806
+        },
+        {
+          "path": "references/comedy.md",
+          "sha256": "9f32de341dbec20910c062d2389117da874e59c203b73c18d79f2199e43ec3be",
+          "bytes": 12833
+        },
+        {
+          "path": "references/fantasy.md",
+          "sha256": "a340a58f5a5d300b060cd2449be10715d3a429f2877e9a40a31d1f3403cb7f18",
+          "bytes": 5440
+        },
+        {
+          "path": "references/historical.md",
+          "sha256": "5cf404b64edcab53d5c32c9c2c2e764e0cea544e9263472ceb2f063620feb58a",
+          "bytes": 4684
+        },
+        {
+          "path": "references/horror.md",
+          "sha256": "61fd22293b91bc940b627f0d5a61a3998f12d69bf87986deb44c20ee41143ab0",
+          "bytes": 3028
+        },
+        {
+          "path": "references/mg-ya.md",
+          "sha256": "438e4e22bacc6c6ccb01ab57c03aa16502b8de6c3afcde8c670c2aebccc07ecc",
+          "bytes": 3061
+        },
+        {
+          "path": "references/mystery-fair-play.md",
+          "sha256": "b02d7291a2ea2eaf32bc9fb4afd87dfdc2697d87de0acd646181f6fef353d5b1",
+          "bytes": 3665
+        },
+        {
+          "path": "references/romance-beats.md",
+          "sha256": "9b4f4f93037f662118fc317e4670a1da0376302fe371e6c82db5dc62509adadd",
+          "bytes": 3623
+        },
+        {
+          "path": "references/scifi-pipeline.md",
+          "sha256": "aa27244ac38c26d6c85084f0bcb8e2e4ff5c17cb48bea3498b4e57ce61a81549",
+          "bytes": 3599
+        },
+        {
+          "path": "references/serial-episodic.md",
+          "sha256": "861a4a6b92f90b3164742067180ec8b612dfa2efa27219bd6a337efad7510428",
+          "bytes": 6500
+        },
+        {
+          "path": "references/thriller.md",
+          "sha256": "7501d989782d176a8bc41e98a970ce87d8bbec0d605f9d4c9089af1b9ce29e68",
+          "bytes": 3399
+        }
+      ],
+      "source": {
+        "repository": "danjdewhurst/story-skills",
+        "path": "skills/genre-craft",
+        "commit": "f2afa9ad560096634831d56f9bedbab21bc65b02",
+        "sourceUrl": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+        "license": "MIT",
+        "licenseSha256": "1c8c7a7b5bef62874f510f603f02ada40f5880668e8983d2fc7d1150b4318226"
+      },
+      "upstreamFiles": [
+        {
+          "path": "references/comedy.md",
+          "sha256": "9f32de341dbec20910c062d2389117da874e59c203b73c18d79f2199e43ec3be"
+        },
+        {
+          "path": "references/fantasy.md",
+          "sha256": "a340a58f5a5d300b060cd2449be10715d3a429f2877e9a40a31d1f3403cb7f18"
+        },
+        {
+          "path": "references/historical.md",
+          "sha256": "5cf404b64edcab53d5c32c9c2c2e764e0cea544e9263472ceb2f063620feb58a"
+        },
+        {
+          "path": "references/horror.md",
+          "sha256": "61fd22293b91bc940b627f0d5a61a3998f12d69bf87986deb44c20ee41143ab0"
+        },
+        {
+          "path": "references/mg-ya.md",
+          "sha256": "438e4e22bacc6c6ccb01ab57c03aa16502b8de6c3afcde8c670c2aebccc07ecc"
+        },
+        {
+          "path": "references/mystery-fair-play.md",
+          "sha256": "b02d7291a2ea2eaf32bc9fb4afd87dfdc2697d87de0acd646181f6fef353d5b1"
+        },
+        {
+          "path": "references/romance-beats.md",
+          "sha256": "9b4f4f93037f662118fc317e4670a1da0376302fe371e6c82db5dc62509adadd"
+        },
+        {
+          "path": "references/scifi-pipeline.md",
+          "sha256": "aa27244ac38c26d6c85084f0bcb8e2e4ff5c17cb48bea3498b4e57ce61a81549"
+        },
+        {
+          "path": "references/serial-episodic.md",
+          "sha256": "861a4a6b92f90b3164742067180ec8b612dfa2efa27219bd6a337efad7510428"
+        },
+        {
+          "path": "references/thriller.md",
+          "sha256": "7501d989782d176a8bc41e98a970ce87d8bbec0d605f9d4c9089af1b9ce29e68"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "27a76323cf70de68c651262be1565042b305ed0bafee7d1286ade31734abb801"
+        }
+      ],
+      "patches": [
+        "Added prominent BytesStudio video-scope note and adapter link",
+        "Changed absent optional sibling conventions link to pinned upstream URL",
+        "Included root MIT notice and original local video adapter"
+      ]
+    },
+    {
+      "name": "video-genre-director",
+      "origin": "first-party",
+      "installedSkillSha256": "e0116ddb57c28ffa3444ae93c56f28420b4cdcdea82dc60a8833d7cd2633e500",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e0116ddb57c28ffa3444ae93c56f28420b4cdcdea82dc60a8833d7cd2633e500",
+          "bytes": 4826
+        },
+        {
+          "path": "references/character-drama.md",
+          "sha256": "fe34ab899c8cb7c0a125ffb55e9d15bb8f860ee75223e03830b4a061a9cfa862",
+          "bytes": 1803
+        },
+        {
+          "path": "references/comedy-sketch.md",
+          "sha256": "4a6dde5bf30f30f9056d81b7aba7dfa9656a36d16256c3fcffc3e0f11111916c",
+          "bytes": 1815
+        },
+        {
+          "path": "references/educational-howto.md",
+          "sha256": "28af00ee6664e681e8ed3830d64cca6c8f240690dd83cee70623e5a63f04c1bf",
+          "bytes": 1875
+        },
+        {
+          "path": "references/food-cooking.md",
+          "sha256": "2a85535132f08d3fc1b0dece5da4b4db99a5e7d8b6cf77d6c67f94485fdf86ad",
+          "bytes": 1967
+        },
+        {
+          "path": "references/gaming.md",
+          "sha256": "81e4c13b2c5f8e4e8dadb2fbf47fdcf9593129ad3e5ee85e967c4654a9a948d3",
+          "bytes": 1810
+        },
+        {
+          "path": "references/satisfying-process.md",
+          "sha256": "aba9eb767412cc4b91388e5dfd9f9d5a88599239fb822fe4b7be37a447f52e3b",
+          "bytes": 2037
+        },
+        {
+          "path": "references/science-history.md",
+          "sha256": "13155aa5dc89bbaddd22e5c8242439cbc4fff95b88b7930f081d2c2270e6290b",
+          "bytes": 1978
+        },
+        {
+          "path": "references/suspense-horror.md",
+          "sha256": "095a90e072073c4977d9490eed026bce78ab931d311aed5db474f92e65019203",
+          "bytes": 1832
+        },
+        {
+          "path": "references/tech-product.md",
+          "sha256": "1814b76b0ee85595bdbf37adbf5b2550598aea1068a4736bc651b93f1091bcf1",
+          "bytes": 1860
+        },
+        {
+          "path": "references/travel-culture.md",
+          "sha256": "7f9f720edeffd938a1a259b9e8f8268a1fe41e81d192c913c23d9b89cf774061",
+          "bytes": 1904
+        }
+      ],
+      "source": {
+        "kind": "original-BytesStudio-guidance",
+        "revision": null,
+        "research": "documentation/video-genres-research.md"
+      },
+      "themePlaybooks": [
+        "references/character-drama.md",
+        "references/comedy-sketch.md",
+        "references/educational-howto.md",
+        "references/food-cooking.md",
+        "references/gaming.md",
+        "references/satisfying-process.md",
+        "references/science-history.md",
+        "references/suspense-horror.md",
+        "references/tech-product.md",
+        "references/travel-culture.md"
+      ]
+    }
+  ],
+  "runtimeChanges": {
+    "installed": [],
+    "sourceCommandsExecuted": false,
+    "providerCalls": false
+  },
+  "structuralValidation": {
+    "tool": "Existing Node.js, bundled YAML parser and project Markdown validator",
+    "problems": [],
+    "preservedExistingFileCount": 3018,
+    "unchangedUpstreamReferences": 10,
+    "playbookCount": 10
+  },
+  "limits": [
+    "No rendered workload or audience performance comparison",
+    "Python quick validator not used: PyYAML was previously verified unavailable; no dependency installed"
+  ],
+  "behaviorValidation": {
+    "observedAt": "2026-12-30T09:36:19.155Z",
+    "cases": 10,
+    "samplesPerCase": 1,
+    "evaluatorAgents": 2,
+    "result": "Met bounded planning criteria after one educational-artifact caption/count correction",
+    "evidence": ".agents/evals/video-genre-director.md",
+    "mediaRendered": false,
+    "audienceComparison": false
+  }
+}

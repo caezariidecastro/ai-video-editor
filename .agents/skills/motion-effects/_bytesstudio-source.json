@@ -1,0 +1,28 @@
+{
+  "name": "motion-effects",
+  "repository": "charlie947/motion-graphics-skills",
+  "path": "skills/motion-effects",
+  "commit": "66e3609353f41b34b22ddf40c68698ad04cc4d4b",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/charlie947/motion-graphics-skills/tree/66e3609353f41b34b22ddf40c68698ad04cc4d4b/skills/motion-effects",
+  "upstreamSkillSha256": "576540bd2e6a4b7e134ec621eaf4d74e6edaaa02b9a4f04daef364bea20566d9",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "576540bd2e6a4b7e134ec621eaf4d74e6edaaa02b9a4f04daef364bea20566d9"
+    },
+    {
+      "path": "references/effects.md",
+      "sha256": "131c4b7f4aef9e03f62eebb752afa0435cd42112e6dbf04be902cd9763965651"
+    }
+  ],
+  "installedSkillSha256": "b39283b2b7194308ded5ec7f06305cfce0fc214b9f8b412d6a3fcaec937623d9",
+  "patches": [
+    "Added local tool/timing/authorization guidance",
+    "Set Sound as default original music/SFX provider and preserved music-use constraints",
+    "Removed floating HyperFrames install suggestion where present"
+  ],
+  "conditions": [
+    "Instruction-only extension; no generation, provider account or runtime activation performed"
+  ]
+}

@@ -1,0 +1,52 @@
+name: Content quality report
+description: Report a specific content, brand, accessibility, visual, or audio quality defect.
+title: "[Quality] "
+body:
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact and version
+      description: Give the project-relative path, export version, and relevant timestamp, scene, page, or text excerpt.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Main quality concern
+      options:
+        - Product accuracy or unsupported claim
+        - Brand voice or visual identity
+        - Story, clarity, or audience relevance
+        - Accessibility or captions
+        - Visual, animation, or audio defect
+        - Asset rights, privacy, or provenance
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and governing reference
+      description: Link the brief, brand rule, approved reference, or quality criterion that establishes the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed defect and evidence
+      description: Explain the audience impact and include sanitized evidence or an approved artifact reference. Distinguish observations from assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction and verification
+      description: State the smallest useful fix and how the affected artifact and dependent outputs should be rechecked.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials and unauthorized private assets from the report and attachments.
+          required: true

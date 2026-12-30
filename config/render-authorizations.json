@@ -1,0 +1,3101 @@
+{
+  "schemaVersion": 1,
+  "jobs": [
+    {
+      "id": "diagnostic-hyperframes-20261229",
+      "projectDirectory": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229",
+      "manifestPath": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\hyperframes-job.json",
+      "manifestSha256": "153D610664D71DB17D55825445227310EE1059915B2FE79EE744E16D6AC33569",
+      "reviewedBy": "Codex source inspection 2026-12-29",
+      "authorizationSource": "User rendering diagnostics Phase 3 explicit local smoke tests",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\browser\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\browser\\index.html",
+          "sha256": "208035F22932E8BC15217B9DA8390ED789831E5925AC14C5639CE0F730F79104"
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-blender-20261229",
+      "projectDirectory": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229",
+      "manifestPath": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\blender-job.json",
+      "manifestSha256": "4DAB5D7B19D9276AFFF4EA734766DD2DBFE3F6A35408AC5DFE8C96EEC248D647",
+      "reviewedBy": "Codex source inspection 2026-12-29",
+      "authorizationSource": "User rendering diagnostics Phase 3 explicit local smoke tests",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\blender\\python-check.py",
+          "sha256": "0D8D15408437871BBAC087E9AE2219DB870D239BD868F2323AABBFDE31401F87"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\render-execution-diagnostics-20261229\\blender\\scene.py",
+          "sha256": "C1F066B4AFC15D176E8AD5523EAB39B933C7B74C63B984677DF29E3357503EA4"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s01-preview.json",
+      "manifestSha256": "AB4B030021B39072E9F507FF0020364C64E57A90186FAC2FE5C7C736BA14635C",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-preview\\index.html",
+          "sha256": "047206D79AC2D35A072D64880C2C721325F37E54BA41DA0D9B89AF6A7CB9FA42"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s01-final.json",
+      "manifestSha256": "5CFF72E1C75CCA50B4704DF75B586979EDB04D1BD880562C05672358AEE4B61B",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-final\\index.html",
+          "sha256": "2F5E562CF8F52D96A4D303A5EFD20AD591E3A5E764D31B1FF5DDC35A4EC178D6"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s01-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s02-preview.json",
+      "manifestSha256": "8845A38DADF58FEF6AD38E9A5838D2482405D209A2619245D5BEB90DE8D62DE5",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-preview\\index.html",
+          "sha256": "ED0D5C9866C30DCF708BC1D9376AEB32A6CB58130904834F0BBCD9D5D92ADD2E"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s02-final.json",
+      "manifestSha256": "0D6F283A827A5D1F5E45FE6FBA794DB1CF89ADE9239EF53C0C6EF48FE2BCF8E4",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-final\\index.html",
+          "sha256": "FDAAE34027C8583B3B4616D2468CEA766406BF904844D96B0990D79E7A05588D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s02-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s03-preview.json",
+      "manifestSha256": "1B438961BD58071A00AAF53ACD4AE94E7C4AD73A314EA7312733BB2E98119BDC",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-preview\\index.html",
+          "sha256": "F63CA78E0F9D874E310976B859633E6F2302B36D57DEF3836C5DFB3649D000D9"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s03-final.json",
+      "manifestSha256": "356FC82C13403ED0D9E5B0D855552F8A447072BD7F6207D67BBC0D50DC34E899",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-final\\index.html",
+          "sha256": "5E90BF0E6F57718582D6943EA97BEE9AD5EFFA92A7086F423BCA92585A91A3EB"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s03-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s04-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s04-preview.json",
+      "manifestSha256": "4D89E66196239EAF6FDE24E63FFB8D1EA41D206FE2E1BAF037F87C2D0126C94A",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-preview\\index.html",
+          "sha256": "62FEBFE4939F87D29F081FC8EBB28F5418D8055811E95EA1EFE8DA6DAE412E2A"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s04-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s04-final.json",
+      "manifestSha256": "80079E96DF0BF7E4C258AE29C5E7D72DC740519B404DF80A54BE6C48539C76FF",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-final\\index.html",
+          "sha256": "1BF569DBC99AF42ADA0AFD71B469E7CB7FD5980A6F61163801F6F2E57DCC4857"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s04-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s05-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s05-preview.json",
+      "manifestSha256": "5C7C4077831AEC131F5DBF5E26C80A6C03C433880D90611D4A63DD31677DEB93",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-preview\\index.html",
+          "sha256": "1975F104FDD6669F5468DF0602E9C4FA79EA2D72E70E31B553040BC03DA3EDC4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s05-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s05-final.json",
+      "manifestSha256": "F411863199AC7B6BA310F229299677F7275B3FFBC6478F1D319E714993A72E77",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-final\\index.html",
+          "sha256": "D03FF6939293525648E99A96E006161B971680C4B0A134F3F415BA5E1A256D0F"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s05-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s06-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s06-preview.json",
+      "manifestSha256": "D44C4530D03060D83A4D80CC12F24B70CE6B9B678777F6C10E8806AD39DED84A",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-preview\\index.html",
+          "sha256": "3E147E687E6484C0EDC1276C6C3C9B8448FA9F09277770EFC6A1BD34F7F27B8A"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s06-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s06-final.json",
+      "manifestSha256": "D68DC2DBDD49DE01CCAAB507B04A63F6E681BD02C20E84680D4FFAE3F38287C8",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-final\\index.html",
+          "sha256": "451309105C80E341108E38D5F132746B15CB4D96B23A40EF1F00A3CAE8B4B0C0"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s06-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s07-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s07-preview.json",
+      "manifestSha256": "FA8399D582DFFE011D8DF0A14A831B69B75608EDF6F731CA912B34ED3840FD7E",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-preview\\index.html",
+          "sha256": "2F05C48522F044A0C97A2BF84B65426529A4FFEED9BB660487DD6ED305C170BA"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s07-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s07-final.json",
+      "manifestSha256": "5E9F46B34FA6A3F2A616C7F9E5B82ADA9D95A1730A9DBC73AC13183FF3F39FE3",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-final\\index.html",
+          "sha256": "B2D56BC67B2DB33A64358C13988F1F72E7FD8511B9A85E9F3B152725FB84B212"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s07-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s08-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s08-preview.json",
+      "manifestSha256": "37A0327A290C0C51239534A08F7760F092BAB332DFF7FECBFF05963CD823F04A",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-preview\\index.html",
+          "sha256": "7813F0D33344447282C4413D5DAAEACC094D9D96516EF948F0966FEBF4686D43"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s08-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s08-final.json",
+      "manifestSha256": "283F8A5DDF9E1761B837D2D84D90CDADF45174EA11674710D2C0112E5D55DF86",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-final\\index.html",
+          "sha256": "51D2726FDBA8888EAAF8A9ACDEA1934D3BABFDD9B6BB8626253969311DCB432B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s08-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s09-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s09-preview.json",
+      "manifestSha256": "E9376BC053197D4ECD390B5FABA74D7366ABEC015788096DDBF4B4B487434C79",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-preview\\index.html",
+          "sha256": "5E9E18FC18AC103446FE01D936803E27418E0B9DDCE91B70E39A4B66DE6C809D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s09-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s09-final.json",
+      "manifestSha256": "7AA9D4E5EB5C79E5E76F4127CFFE38DB59A1315989FAC1A4A80CDFCCD03935C1",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-final\\index.html",
+          "sha256": "E62653F298C6833562DCC88BDECA28DD41A0AF4A35AC2CB7A97C66BC011711A9"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s09-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s10-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s10-preview.json",
+      "manifestSha256": "BDB9DBD361AC9C5A1B5162EFC7CF408303272D121B1B63FB722B186BA52FBFDC",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-preview\\index.html",
+          "sha256": "D55A81495A8C0863D957B8E9892C4B97E03E618C8BE37D15B01DECF7E90E2CCA"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s10-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s10-final.json",
+      "manifestSha256": "9CDC932D594EA761583C264FAC5136C2550B8072C9C0BBA25B222BAF8F0A2164",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-final\\index.html",
+          "sha256": "DB56529C47E979BC9849F150E08F1A32FC5C01AD33BEAF25F562B59E8B2612C8"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s10-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s11-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s11-preview.json",
+      "manifestSha256": "EFAAEE0D59E3E9FDCAFA2DE9E3DF45CB1ECCB431F73EC45BC65C5E9EACDC13B6",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-preview\\index.html",
+          "sha256": "F321E50FDC2D4A6E80F30A115D63F89330EDD6A13E88F7A50FC1B704A2184059"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s11-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s11-final.json",
+      "manifestSha256": "19F9BABBD220689DC711087D637F66CA2121DFC4EBED2648DFC8EEE6FB4E7023",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-final\\index.html",
+          "sha256": "02EC84D0CFDA084EAE70AE8E08475E20C32B1316E54DF73A59448E53DC50F186"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s11-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s12-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s12-preview.json",
+      "manifestSha256": "9BEF7D0E35556BB433EAEDD87508C4A69896191500308E4ABA428B5CE87C91AB",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-preview\\index.html",
+          "sha256": "65DEE7B2CBF6A6CE1A01164B45CD53EE74E4F6DAAB54EEC3E39C5BA5354AC822"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s12-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s12-final.json",
+      "manifestSha256": "8A689C774E3B69D7A2F895E89E6728F8EA10681499FAE281FDF1E696B0B69A38",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-final\\index.html",
+          "sha256": "AC50329A21AE7789375160E9D2B2786E105A516C3062DD8F8FCA4CC8C171A740"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s12-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s13-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s13-preview.json",
+      "manifestSha256": "5FD9BDE55EAACE31698EBDD128AB22EBED3C8C43B1781FD70D111D8743CBBF03",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-preview\\index.html",
+          "sha256": "F828108B073BC445AC6FE677709E197B10C43B260957B7BB8D82561126C18E36"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s13-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s13-final.json",
+      "manifestSha256": "7A6B64ADD98B565876138BE270BC51C8E17547AC9C201253CE560883A3DC2B0D",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-final\\index.html",
+          "sha256": "49A1BA3B222EF9D4A9D645F2301EACA88DA9051E21531D15BCEFB5A1E66030EE"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s13-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s14-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s14-preview.json",
+      "manifestSha256": "4EAB445C50ED323BB35B1C9E31C9380F7FCFE7A925566DE260F719245C131234",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-preview\\index.html",
+          "sha256": "F9FA80B619D562AB282AE0FF2E372C3C2404F538B2DA1534D20B0ECB20150510"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s14-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s14-final.json",
+      "manifestSha256": "5C4E60C300C636C172067E66CCF7871B6BBAF3F8FFFA78E242E8193CBD2E6BDE",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-final\\index.html",
+          "sha256": "A2DC6E63B20BB2214033A2F7FAE2DB34666778114E9718D46E27F5478820CF5E"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s14-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s15-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s15-preview.json",
+      "manifestSha256": "69975CC533AAE5164BD3E7484722D9CD4C86BFDE547DB3E890682FEFCBE90A5F",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-preview\\index.html",
+          "sha256": "4297577C3607EC381B59A3021F13FC2F595496D317CBCF9C84D6D376142CF018"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s15-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s15-final.json",
+      "manifestSha256": "900B56DAEF25E9F735384AA3270FA7F406BAB5A03223740F9A3664129D616A1E",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-final\\index.html",
+          "sha256": "2AFBFA278C02281B7D2D9256E763A07C7906232DDBD53CC43203362EA84BEF4B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s15-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s16-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s16-preview.json",
+      "manifestSha256": "BC6D5410E4E4FB1DE73B7B1386C398648F4E4CF7A892FC07CCF9DF4FBF32FFCA",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-preview\\index.html",
+          "sha256": "A049A188EFA8C5A852EAA8F538F05E1B57B9C8399B41C338D18725607BEBFAB7"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s16-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s16-final.json",
+      "manifestSha256": "A9B493E3AA9F58DC7C253CF434DDCB20E7601BB0A8DBDF9CCD0415DBFD524716",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-final\\index.html",
+          "sha256": "7C20F8B1B55FD6A52EAF4963B4565051445A52BE0D5AD2C3CC7719E78D1E85BC"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s16-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s17-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s17-preview.json",
+      "manifestSha256": "61D18DA5118528B709D1AED135F33CC5F7469D4B074D70334E8E958837272DA5",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-preview\\index.html",
+          "sha256": "FED5CDDBB37CB37AEFCFE6625A5A32D023F71465B8619FBA2625749F4AC09B1D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s17-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s17-final.json",
+      "manifestSha256": "9D32AD04334466B91F1B3F893A2CFDCE4265371754E1C7516529BD2F4A4E8F88",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-final\\index.html",
+          "sha256": "6268F449593EB4A7EC1AABB19E7349AEF8993B8647802C68DCB3234930418351"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s17-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s18-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s18-preview.json",
+      "manifestSha256": "D7512E3CA58CB82859C12115BE20A353D2C499B310F330C3BB8BBA851E827B9F",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-preview\\index.html",
+          "sha256": "E09B8E3D68B41C431F89459C10ACD31B76A5C3A4F2F1F1C20E25FF753987C1DF"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-preview\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-preview\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s18-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s18-final.json",
+      "manifestSha256": "C05EA95E11887ACB1F57E465D7346BB8A6EDFD407DC984C652E47A0FD4AFE976",
+      "reviewedBy": "Codex inspected existing episode modules and recovery builder 2026-12-29",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-final\\index.html",
+          "sha256": "2F3F302A28AE900EF29A0E4582E17F190BACDEE89B195D5CC0995460EC90AA52"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-final\\assets\\gsap.min.js",
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s18-final\\assets\\fonts\\episode.ttf",
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s19-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s19-preview.json",
+      "manifestSha256": "B095AAED852DEEBD0D16135541BF423F0AA48B7F1F1F7149CF13766B972775CA",
+      "reviewedBy": "Codex reviewed software encoder fallback after native capture_streaming stall; same closing-shot source and new output version",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "sha256": "1908C1D9C919444D382BC4BB8702B2C1D49EC348E74EC27196C8BE9EA255CA82",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\index.html"
+        },
+        {
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\assets\\gsap.min.js"
+        },
+        {
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\assets\\fonts\\episode.ttf"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s19-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\jobs\\s19-final.json",
+      "manifestSha256": "628DC59DFC163C1386F2BC5349735BEB653FFC3168B3F9B648679ECACB2DC60B",
+      "reviewedBy": "Codex reviewed software encoder fallback after native capture_streaming stall; same closing-shot source and new output version",
+      "authorizationSource": "User Phase 5 recover existing Episode 001; local full rendering standing authorization; audio unavailable, subtitled animatic only",
+      "inputs": [
+        {
+          "sha256": "3AEAFC89783A3FE3F0CABD2F1F777B8F36B073A9E5CBD0EEFB05E6FF8B2EFC8B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\index.html"
+        },
+        {
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\assets\\gsap.min.js"
+        },
+        {
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\assets\\fonts\\episode.ttf"
+        }
+      ]
+    },
+    {
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/assemble-preview.json",
+      "manifestSha256": "DCEA673ECCB64D3EF15E5C274EC5CC4F48CF6BA5654B05E8CB22DEC3FF61D0EE",
+      "reviewedBy": "Codex verified ordered scene output hashes and media validation receipts",
+      "inputs": [
+        {
+          "sha256": "A856614A3B09C508E58829EBE3488F79769CE3ABE35663AA01426CA916AF7C53",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s01.mp4"
+        },
+        {
+          "sha256": "866DDF54B265687C278845868C91B907B8ABDE990063CDD8E91CC9CDA1F2F9E6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s02.mp4"
+        },
+        {
+          "sha256": "8F5B013E74AD66EA333B980C22D140F8E8E4104D9398D49F2D8E9C5CA4514839",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s03.mp4"
+        },
+        {
+          "sha256": "78C39303115A67D4B3FF69DC2DA9C5CEC589CF4F721C82130C0C0874D8F124C4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s04.mp4"
+        },
+        {
+          "sha256": "1E2BCD09A362EAB80A95930B4119A99F9DA3D41DE5FC61FAB547083B54971AF1",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s05.mp4"
+        },
+        {
+          "sha256": "E7A5E4A9CB79D1BF07EDCDF1490A1221EEC8A7FF4E16AED542E87205782738C3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s06.mp4"
+        },
+        {
+          "sha256": "28098563A5E56143DFDC2D52DE4019B88CFD55F4DB1B0ED17EF8C351C50453A3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s07.mp4"
+        },
+        {
+          "sha256": "174EA963E9D56FB21601572BDEC57D1D7E2078DF53AAE3A1D6F3998FE906D733",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s08.mp4"
+        },
+        {
+          "sha256": "57A4EB536F316D95EFEF7D5885E146745199E4AF7635EC6A5B1BF9563651774E",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s09.mp4"
+        },
+        {
+          "sha256": "ACE15BC75862D485207AFFA25D1118C997993E9EC3F1E4F62C2AE930D8E5688C",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s10.mp4"
+        },
+        {
+          "sha256": "95E95533820C555F5F385FA0BC772AA9489226BE5D7AEE9062577CD44D58E4C8",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s11.mp4"
+        },
+        {
+          "sha256": "6FCAE31D980B529A6F88079A22ABCDC4B37C83E1B6017861FE8538BBA8C40971",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s12.mp4"
+        },
+        {
+          "sha256": "8B880BD96338EFDAA56BD2C1B275E40A87F7FF6A7FC5908765B80BD770CE3C1C",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s13.mp4"
+        },
+        {
+          "sha256": "0DD7B288142FDC2BB43EF32C157C3FD5BE8EEE895A1BDEB052C0E108D038AFC9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s14.mp4"
+        },
+        {
+          "sha256": "C41380445AAD5C9CBCB5E31243DEB53352ECB372183A1F204477129B5526A809",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s15.mp4"
+        },
+        {
+          "sha256": "11EAD41D9D0B7FB9485CD78BE16495A251BFBDDE884B516BE6C03FA4ECDDEBC3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s16.mp4"
+        },
+        {
+          "sha256": "D08ABFCCBA9D69B1D73C19D1AF99F23C8BC9055CDCC89A14FD31233589B65178",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s17.mp4"
+        },
+        {
+          "sha256": "36A131040B05439739393469737A9076CD2F45107214E40B21A31F0EB609700F",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s18.mp4"
+        },
+        {
+          "sha256": "DCE3376E0AF8B6863116EF56109E0B132DAE316CABE2C1C4153E33550FEB8101",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s19.mp4"
+        }
+      ],
+      "id": "ep001-assemble-preview",
+      "authorizationSource": "User Phase 5 recover Episode 001 and standing local production authorization; subtitled animatic while required audio is unavailable",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down"
+    },
+    {
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/assemble-final.json",
+      "manifestSha256": "56B3CECFAE468B62AE023EDA6AF86F37D3D0CF06D13100CC95D01F477D05252C",
+      "reviewedBy": "Codex verified ordered scene output hashes and media validation receipts",
+      "inputs": [
+        {
+          "sha256": "83C8A59C3B856A78A7FF0F2334845AA11A5EBD84BDFA7BCE1DA8E446EB334A9E",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s01.mp4"
+        },
+        {
+          "sha256": "1A2CB0E310672F31DB390CC8A6DCF9FD43025DF8EBB233016E224FC1B75EBB6F",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s02.mp4"
+        },
+        {
+          "sha256": "727182EF9FB49AA40A0F7FEB556BF9072D4411237DBD16AA78E2B5633BD033BA",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s03.mp4"
+        },
+        {
+          "sha256": "08E74B79BC54B0211C3EBCEB24650E75D960AB4D5B77CD5DB3B9EDF48911031B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s04.mp4"
+        },
+        {
+          "sha256": "CAFCF96EC2715FDF491A64FA3C86C54519108CD2C90103BFA524579CCA6CBC32",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s05.mp4"
+        },
+        {
+          "sha256": "1088CC0D0EB6C47340CF08F2AF6FA323D67B6E35DA5F1734CF171DB98336A8D9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s06.mp4"
+        },
+        {
+          "sha256": "0A7589D46D0BE1B6043C2B4D41600CDB9D90C038C0F34C86852F217B18E3FA8D",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s07.mp4"
+        },
+        {
+          "sha256": "A56AE0106DD5D586F54099697856A2A453BCEE792282A3ADFD0A55C8F70DBCB8",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s08.mp4"
+        },
+        {
+          "sha256": "9789FCD78CF25E0CE2EEEBF0713FB4D12E3472E0462A50906BC0174AB8F183E4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s09.mp4"
+        },
+        {
+          "sha256": "0BC2144FD6822C607071480C81326E10F326A4B98B4DF08879C092A8CD6A43E7",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s10.mp4"
+        },
+        {
+          "sha256": "E33DA6481F14BADE6F8EA3F7F65A7A32C0FA45961596E35B50CCB63CB0B40AE6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s11.mp4"
+        },
+        {
+          "sha256": "634E5BB050B7F7AA624E2123368788E97BB9FF1F1AC675ECB96EDB9F8AF6A5E4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s12.mp4"
+        },
+        {
+          "sha256": "F12B0CFA4A0DB4F5A03B8C8975BF9666A81A041A60BB329FFC396305E2632AB4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s13.mp4"
+        },
+        {
+          "sha256": "86139E6D7DBB72248ADEE5282D1D23484A878B100775EE7329025A5C0D9884B3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s14.mp4"
+        },
+        {
+          "sha256": "453D56D029F702BDBE49A6D3A197D8E6D82FDF113F2AEA1A672160CF39F8136A",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s15.mp4"
+        },
+        {
+          "sha256": "6219CB102B5181CCF5AB2AC3296CF8CA95AEB7552F267C04C262D5700B3768F9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s16.mp4"
+        },
+        {
+          "sha256": "94525E5A3B48D1973D2B40D3A47B1937B5FD85E4369E87F86EABF43C85DEC032",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s17.mp4"
+        },
+        {
+          "sha256": "B188488442B7420D7EADBF7925C4F68F06694BF1C417B58430B73F7D72CB8CF6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s18.mp4"
+        },
+        {
+          "sha256": "BB0B5259E3AD94919A6E3B7224F866FE547CB1E30A3ED53CE594130BAE3CF97A",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s19.mp4"
+        }
+      ],
+      "id": "ep001-assemble-final",
+      "authorizationSource": "User Phase 5 recover Episode 001 and standing local production authorization; subtitled animatic while required audio is unavailable",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down"
+    },
+    {
+      "id": "karera-20261229-153522-b01s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S01-preview.json",
+      "manifestSha256": "1E259128647F4F6EEAC27CEA09746EF824C80DE6D9A149D7A0620F4D32AE2FA7",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b01s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S02-preview.json",
+      "manifestSha256": "BBA89FB172D6141088D54716D4C063DFA2508375582EA65B73AB51E5A75C95F1",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b01s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S03-preview.json",
+      "manifestSha256": "A0AD30AE74DCBC95900D2956E3D50EDB2C14B0E23548FA209F102F4F7D16B58A",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S01-preview.json",
+      "manifestSha256": "9F3F4A84F9D5DA07250AFADF1791E34F931EFEB499F7327932ED47FC3B776617",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S02-preview.json",
+      "manifestSha256": "FB297BB9DCCF9F2D74C66A8D059A71685F51B644BB1D86C73854E54F128E87B0",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S03-preview.json",
+      "manifestSha256": "4686A310BEF2277C0A458D7526CC09C505A8B4E7BBA5DB71CFF8827828D65AF8",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S01-preview.json",
+      "manifestSha256": "C2005014AB9651BE2617836B9CA39D8A268A68D64471A791E782FC7470EC134A",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S02-preview.json",
+      "manifestSha256": "04CE548B11EB0A855E38DD6BAB7BC13783E01C16704B54C9367009C207038CAC",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S03-preview.json",
+      "manifestSha256": "00FD950BE9BD97FF6FD52952462FF0D3171527A846B021A50E9E15B65D15FDEF",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S01-preview.json",
+      "manifestSha256": "60C03D3F1761F9C060D7F6FC8DCA82247A58C87FBA5D78B218E9E6C14A4D2991",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S02-preview.json",
+      "manifestSha256": "5BA29590E8F976E6378830535DD4187FF0A41615F9B53226121BC32DEB4AEE9A",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S03-preview.json",
+      "manifestSha256": "6B87012DB33E8337518CDF45D1745CD7CBD9CA0A543320147220237137C90B8C",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S01-preview.json",
+      "manifestSha256": "801DC879BDA8A60CD42B5900F63CFBAC2533B41C8C9CA01FF8A2D02C6B915312",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S02-preview.json",
+      "manifestSha256": "95E3E20D490B900C659228ECB753D5AD975D486BD5C916C3BD3A1D7B74BAC270",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S03-preview.json",
+      "manifestSha256": "8E1135C8B61B5C994779758046FF8F633B507B8798211EF9E41EF1BF626CC2F6",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S01-preview.json",
+      "manifestSha256": "4A7F4CF3AF47CA10E38141B7E02FEEEB0974035252A17237434AADFCE0DB4F3C",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S02-preview.json",
+      "manifestSha256": "389D452CAB1C639678DE41DF7A4C4E8DB2BEC0F02A84724CD628CA4DDA390C72",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S03-preview.json",
+      "manifestSha256": "B385B9D3BB2E8136C4A6964D5775D9CA984E3662447B18864C5509A8FECEDB3F",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S01-preview.json",
+      "manifestSha256": "00843AD6032CA64C1A843362F06444CE292FD69078D5085A9C2DE2B6770E28D1",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S02-preview.json",
+      "manifestSha256": "165DCF2247A8EA8BE96CBEF6C2AC4B80AE3AEC781D7D27D2B36B4C89E41D9921",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S03-preview.json",
+      "manifestSha256": "4FA313CE46CABD36A0DA4F9DEBF9C8186FE058E9B888EDD4697BDFB23C3EB5DC",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S01-preview.json",
+      "manifestSha256": "057BA2BC2C84300E83CCC26660F085331AF1B5EA75C3CE9FE938F0661C943610",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S02-preview.json",
+      "manifestSha256": "820D7B82BCE9BC499CF91B4281822F75812A6832A1857E75E6A83D8F92FAD8A6",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S03-preview.json",
+      "manifestSha256": "2D5FADEA1E1FA908DF0926A60502732DFF9884BE36C437E8FD39B8A4B088E0CB",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s01-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S01-preview.json",
+      "manifestSha256": "E3213AF5F186109333BB27D35C89354A4E490BAA34A17175C3C5F0675E086A59",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s02-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S02-preview.json",
+      "manifestSha256": "ACF60416980A7AB09BBA9844A8A795A2EBCA20CB98BBF4C5EC4ED8E954D11548",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s03-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S03-preview.json",
+      "manifestSha256": "D039DAAD38D02A22DF1BD0161B795B13A6F89C1516FE95B9F3D6709BC04B2FAE",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b01s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S01-final.json",
+      "manifestSha256": "A8C8FEFD2A8303DEEF4A6DFA87F093CEEA3A11F1CBC80BC3B9CAD313511BFC58",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b01s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S02-final.json",
+      "manifestSha256": "2601DD82D63268DF48E1407A38A786704FA38E1764D10C626055F59B9AD9EFA3",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b01s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B01S03-final.json",
+      "manifestSha256": "561745DB415D6878BF620DCD97BE871D186B60AEECACE7FDA2AA49363A2202E7",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S01-final.json",
+      "manifestSha256": "307C92E1E25796A625107E35526DB26D1D8030FA08DE175E1B4F1D9D79B5D5B4",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S02-final.json",
+      "manifestSha256": "E5FF7134C8819424922C6212715F151431F74BE73B39BEACCCB8043D1C01EF01",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b02s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B02S03-final.json",
+      "manifestSha256": "C072DF4852A70D9AA81B35849CE1D8C590A08222AAB62FB15A22C5F629BE72AE",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S01-final.json",
+      "manifestSha256": "C9580F33E30D6F2B4741527954EBC94705D8A6D9B7AA7E5821E781B4D28F0EA5",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S02-final.json",
+      "manifestSha256": "E5FC3E880BFAD5B0024DFA91A0619BEE98304ADEF4970F2C7FC0432B0A3D4A21",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b03s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B03S03-final.json",
+      "manifestSha256": "FCF336D90D21538B9387AB276646E3438E538DC8DF38AAF44CB3E4DB985AD011",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S01-final.json",
+      "manifestSha256": "66712716F1595B52CD2B10CC43F462E866D617D2710C1BBC3DFC0FB3FA22C2AE",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S02-final.json",
+      "manifestSha256": "664288BD27F434578AC39695DC5C3D640BA06FE8BD7296F033E2400D9576D8B8",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b04s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B04S03-final.json",
+      "manifestSha256": "C35C07B9AC9483E15EA74B047CA94BBD812DF5E3CAC4D6E87D34101E726E5BBC",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S01-final.json",
+      "manifestSha256": "E49F2842C32331DACACEEA23AD34BF39905BB80AF3AF41734AC07BF6E35538AB",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S02-final.json",
+      "manifestSha256": "1444A2FCCABDBB4CA7D8DB146238BE2878ED36A12A2875E021EB9329B84231F9",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b05s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B05S03-final.json",
+      "manifestSha256": "1AF0802BA9667F45A29DF8B1D57B13AF46FDD56DDEEC0247662AAE547A494DA7",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S01-final.json",
+      "manifestSha256": "4E289BB08F0179DBD4071912C1C29CB42979961D65D9B49BEDA9F8E44017EF85",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S02-final.json",
+      "manifestSha256": "2226F39BFF5EC2CC48286B52E968963E2CBE7280D6F68D3D949B11F7D79A6302",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b06s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B06S03-final.json",
+      "manifestSha256": "27D5A3B374FE4D55C2188602243B9DA980DBCF8D22CE29E61204FDE5A047E08F",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S01-final.json",
+      "manifestSha256": "5B4EC299E363A6FC0776347D71767DE61F27249735ADF801394624A5B4B0C701",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S02-final.json",
+      "manifestSha256": "0487A7F28980C769C8543B05DE9BBC613314E5759D1948D5C1FEF348C0BFD647",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b07s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B07S03-final.json",
+      "manifestSha256": "D1A85BDEA03A8BC6FF22E691F4937B4220B0CFA4685D3C15596C056499631A42",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S01-final.json",
+      "manifestSha256": "6888390EBEAB671521EB4FEB21CE7123083B2B4272779BF4F0307F282E6A2023",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S02-final.json",
+      "manifestSha256": "1D02A64733CA026C0D0C3A850091A43923BBCD10DC23DF98EAB7EA677D00CDF2",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b08s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B08S03-final.json",
+      "manifestSha256": "6EF7AFE1F57004CAB81E210011EE050CE107A4A0943C374795A35569BABECBF9",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s01-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S01-final.json",
+      "manifestSha256": "8073D765C8A45FE0229ABDBF7F52DAAE64ADF5E4F10A962C40BAB0BC5F1B4269",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s02-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S02-final.json",
+      "manifestSha256": "B2F8C429D39FB434F78E3D5B2BB93FF0C65EED06F5426121053A22DED03D1C4C",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-b09s03-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\B09S03-final.json",
+      "manifestSha256": "3DAB7A72043C84CC007CC42F6EB8FC6598367E20EEBFCBE7AA7914AB25847A4E",
+      "reviewedBy": "Codex authored and reviewed original build_episode.py, scene inventory and Blender EEVEE benchmarks",
+      "authorizationSource": "User EP001 request and standing automatic local production authorization; 2026-12-29; exact supplied launcher project path",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "EE76776E712E05DFFDD58252FA88FC5A30D0EDB0735E1A6A73F3C8DEC63CEE79"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend1",
+          "sha256": "17C4DD1271FA7712A9C9EC9E76B4435E37B1B81045302E3E7CC81847C51B83D1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Cast-Library.blend",
+          "sha256": "17C658111E02C08E1A9E4D38F20AE4C6AA35FED5ECC54A3C45ECA94A940162BE"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-preview-batch-v1",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v1.json",
+      "manifestSha256": "7EF9E2EAAC83C04418B6C993B3BE2DCFA0E648A2954C4E8FA6A47CB35FB31657",
+      "reviewedBy": "Codex authored/reviewed bounded sequential EEVEE source, direct local FFmpeg calls, PNG receipt recovery and source contact/camera checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "979E278AD901CA1A98DE9629340DE8F6626C2200A20BEA7C0B5AF50EE3B4C336"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "33F262F10F98BA0014D39FE92099B307032542C71F96B6F85DC66B7C2511DFAB"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "karera-20261229-153522-final-batch-v1",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v1.json",
+      "manifestSha256": "1B2ABD5E4F06F4334E35D466B80E6C88061B6A1F96720263FB6573F549B7A533",
+      "reviewedBy": "Codex authored/reviewed bounded sequential EEVEE source, direct local FFmpeg calls, PNG receipt recovery and source contact/camera checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "979E278AD901CA1A98DE9629340DE8F6626C2200A20BEA7C0B5AF50EE3B4C336"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "33F262F10F98BA0014D39FE92099B307032542C71F96B6F85DC66B7C2511DFAB"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v2",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v2.json",
+      "manifestSha256": "462E6C9EA03EBAF4ADEF171DE695F76B3516917AB7B3E9136F0165CBA646025A",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "127FF805F2088EBA97FB4D2ACB366C6F4CD78DE0BBB96ABA33E486F3AC0767D6"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "EF28E10F7C91E3A4E85792B4250BD37F03D520BFE71268329D7EAEE5CCBEE32B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "00E5B2475F10E63DA087104D507D40DA1E856BE4C8EEEE89B0E6C9964F8FDBF1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v2",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v2.json",
+      "manifestSha256": "44467CD3D77386F86A2E6A4CB73F9720E65B7AD1099DBDC32E14BBE233E23296",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "127FF805F2088EBA97FB4D2ACB366C6F4CD78DE0BBB96ABA33E486F3AC0767D6"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "EF28E10F7C91E3A4E85792B4250BD37F03D520BFE71268329D7EAEE5CCBEE32B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "00E5B2475F10E63DA087104D507D40DA1E856BE4C8EEEE89B0E6C9964F8FDBF1"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v3",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v3.json",
+      "manifestSha256": "FC909651732C509537016A8E41E5633E69B48BAFBE38B2A8C423261EB8ACFE9C",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "967409A747D44D135D406B0A5C0502D0EE1511DEED52E7A1DFA5CE9F799C9FE5"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "930A8634DCA771B8F6A4A6242F6C8F56F960115FB6E90D870BED0281B9F39789"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "9ABA7181DD85BF5CCC6CCD9B1DABA318D7011A1BE549F1DA06748482A37B464C"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v3",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v3.json",
+      "manifestSha256": "E95296A0A5C912BC1A2BD357888E5B68DBED712DE85A13B528D12492EE37B116",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "967409A747D44D135D406B0A5C0502D0EE1511DEED52E7A1DFA5CE9F799C9FE5"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "930A8634DCA771B8F6A4A6242F6C8F56F960115FB6E90D870BED0281B9F39789"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "9ABA7181DD85BF5CCC6CCD9B1DABA318D7011A1BE549F1DA06748482A37B464C"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v4",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v4.json",
+      "manifestSha256": "6516DB2E04D7DFE84878FDB67A2E5CD03EE06C96ECD0B254559ACBC85C4313FE",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "79F2686111FB18CC4C50C2A2806670D2DF9ACD752AB953DF17B227F07A27BBD4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "967409A747D44D135D406B0A5C0502D0EE1511DEED52E7A1DFA5CE9F799C9FE5"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "930A8634DCA771B8F6A4A6242F6C8F56F960115FB6E90D870BED0281B9F39789"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v4",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v4.json",
+      "manifestSha256": "2E539B048344EF98CA28B4DB9A7EA0FD07D5B7B77BC43F6B4DF3CBB0D6A73DE7",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "79F2686111FB18CC4C50C2A2806670D2DF9ACD752AB953DF17B227F07A27BBD4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "967409A747D44D135D406B0A5C0502D0EE1511DEED52E7A1DFA5CE9F799C9FE5"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "930A8634DCA771B8F6A4A6242F6C8F56F960115FB6E90D870BED0281B9F39789"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v5",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v5.json",
+      "manifestSha256": "19B77C1B2980DD8CD70A9C665E1B00D87388335DA2068B8961C89EF8C0664BA2",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "C3C20CA33AAAAC6C077A059BF09B26D23161A6F7A3BCC0DEFDCEAAAE893A65CC"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v5",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v5.json",
+      "manifestSha256": "3D2831B1F708A9C4B58000533E834426B9D224CB386D55772DA16ECDDA8BA318",
+      "reviewedBy": "Codex reviewed sequential EEVEE source, version 2 camera-safe references, nap/flag/foot contact corrections, fixed local FFmpeg calls and measured source checks",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "C3C20CA33AAAAC6C077A059BF09B26D23161A6F7A3BCC0DEFDCEAAAE893A65CC"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "ep001-s19-preview-disk",
+      "reviewedBy": "Codex verified installed vendor flag PRODUCER_ENABLE_STREAMING_ENCODE=false and reviewed fixed disk capture enum; preserve failed streaming jobs and counters",
+      "authorizationSource": "Current user Phase 5 and standing automatic compatible error recovery; distinct disk capture fallback after two streaming stalls",
+      "manifestSha256": "601F526708465EA6A8AAD688ADF535C81973187ED9C200B12AC16A2550964989",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/s19-preview-disk.json",
+      "inputs": [
+        {
+          "sha256": "1908C1D9C919444D382BC4BB8702B2C1D49EC348E74EC27196C8BE9EA255CA82",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\index.html"
+        },
+        {
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\assets\\gsap.min.js"
+        },
+        {
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-preview-v2\\assets\\fonts\\episode.ttf"
+        }
+      ],
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down"
+    },
+    {
+      "id": "ep001-s19-final-disk",
+      "reviewedBy": "Codex verified installed vendor flag PRODUCER_ENABLE_STREAMING_ENCODE=false and reviewed fixed disk capture enum; preserve failed streaming jobs and counters",
+      "authorizationSource": "Current user Phase 5 and standing automatic compatible error recovery; distinct disk capture fallback after two streaming stalls",
+      "manifestSha256": "9628C138C1EB2EF4D2267DB86320EF0F963D6CA32EBEB4ED5C9B5FACD04717E3",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/s19-final-disk.json",
+      "inputs": [
+        {
+          "sha256": "3AEAFC89783A3FE3F0CABD2F1F777B8F36B073A9E5CBD0EEFB05E6FF8B2EFC8B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\index.html"
+        },
+        {
+          "sha256": "3D1BEA374AB1B703CC5C4105358EEC63C4465EFDC573931DC116E34A0A190C1B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\assets\\gsap.min.js"
+        },
+        {
+          "sha256": "EDFBD22A3D088FC2F5D7C79B8C9C732DF6DC878A60F0A80BE0F92A3C7A634404",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\recovery\\browser-v3\\s19-final-v2\\assets\\fonts\\episode.ttf"
+        }
+      ],
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down"
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v6",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v6.json",
+      "manifestSha256": "19B77C1B2980DD8CD70A9C665E1B00D87388335DA2068B8961C89EF8C0664BA2",
+      "reviewedBy": "Codex reviewed v8 EEVEE animation, lossless PNG cache equivalence, nine measured compression samples with 25 percent disk allowance, and the unchanged 20 GiB reserve",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "F17EBFF1A7D25A4DFA5F30F7A625FCD80F0C210829AF2545EA8F5925AE4A8EE3"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "5B8EAA8091336D24BE6D9F8512FDD64FA9763E107AFD937FE9FE7ACEDF6C91E2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v6",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v6.json",
+      "manifestSha256": "3D2831B1F708A9C4B58000533E834426B9D224CB386D55772DA16ECDDA8BA318",
+      "reviewedBy": "Codex reviewed v8 EEVEE animation, lossless PNG cache equivalence, nine measured compression samples with 25 percent disk allowance, and the unchanged 20 GiB reserve",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "F17EBFF1A7D25A4DFA5F30F7A625FCD80F0C210829AF2545EA8F5925AE4A8EE3"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "5B8EAA8091336D24BE6D9F8512FDD64FA9763E107AFD937FE9FE7ACEDF6C91E2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/assemble-preview-v2.json",
+      "reviewedBy": "Codex verified ordered scene output hashes and media validation receipts",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "inputs": [
+        {
+          "sha256": "A856614A3B09C508E58829EBE3488F79769CE3ABE35663AA01426CA916AF7C53",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s01.mp4"
+        },
+        {
+          "sha256": "866DDF54B265687C278845868C91B907B8ABDE990063CDD8E91CC9CDA1F2F9E6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s02.mp4"
+        },
+        {
+          "sha256": "8F5B013E74AD66EA333B980C22D140F8E8E4104D9398D49F2D8E9C5CA4514839",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s03.mp4"
+        },
+        {
+          "sha256": "78C39303115A67D4B3FF69DC2DA9C5CEC589CF4F721C82130C0C0874D8F124C4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s04.mp4"
+        },
+        {
+          "sha256": "1E2BCD09A362EAB80A95930B4119A99F9DA3D41DE5FC61FAB547083B54971AF1",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s05.mp4"
+        },
+        {
+          "sha256": "E7A5E4A9CB79D1BF07EDCDF1490A1221EEC8A7FF4E16AED542E87205782738C3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s06.mp4"
+        },
+        {
+          "sha256": "28098563A5E56143DFDC2D52DE4019B88CFD55F4DB1B0ED17EF8C351C50453A3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s07.mp4"
+        },
+        {
+          "sha256": "174EA963E9D56FB21601572BDEC57D1D7E2078DF53AAE3A1D6F3998FE906D733",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s08.mp4"
+        },
+        {
+          "sha256": "57A4EB536F316D95EFEF7D5885E146745199E4AF7635EC6A5B1BF9563651774E",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s09.mp4"
+        },
+        {
+          "sha256": "ACE15BC75862D485207AFFA25D1118C997993E9EC3F1E4F62C2AE930D8E5688C",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s10.mp4"
+        },
+        {
+          "sha256": "95E95533820C555F5F385FA0BC772AA9489226BE5D7AEE9062577CD44D58E4C8",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s11.mp4"
+        },
+        {
+          "sha256": "6FCAE31D980B529A6F88079A22ABCDC4B37C83E1B6017861FE8538BBA8C40971",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s12.mp4"
+        },
+        {
+          "sha256": "8B880BD96338EFDAA56BD2C1B275E40A87F7FF6A7FC5908765B80BD770CE3C1C",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s13.mp4"
+        },
+        {
+          "sha256": "0DD7B288142FDC2BB43EF32C157C3FD5BE8EEE895A1BDEB052C0E108D038AFC9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s14.mp4"
+        },
+        {
+          "sha256": "C41380445AAD5C9CBCB5E31243DEB53352ECB372183A1F204477129B5526A809",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s15.mp4"
+        },
+        {
+          "sha256": "11EAD41D9D0B7FB9485CD78BE16495A251BFBDDE884B516BE6C03FA4ECDDEBC3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s16.mp4"
+        },
+        {
+          "sha256": "D08ABFCCBA9D69B1D73C19D1AF99F23C8BC9055CDCC89A14FD31233589B65178",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s17.mp4"
+        },
+        {
+          "sha256": "36A131040B05439739393469737A9076CD2F45107214E40B21A31F0EB609700F",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s18.mp4"
+        },
+        {
+          "sha256": "0DACBF9B2EFAC61127F18CF54525BE4524987E2F6824C62BD59DBD5649F17D7D",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\preview\\s19-v4.mp4"
+        }
+      ],
+      "manifestSha256": "A8E445FB2EF380B5DAE0F5F0A332BDF5AD3D37ABA686AFECD4E2C0B560E9E42F",
+      "authorizationSource": "User Phase 5 recover Episode 001 and standing local production authorization; subtitled animatic while required audio is unavailable",
+      "id": "ep001-assemble-preview-v2"
+    },
+    {
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down/recovery/jobs/assemble-final-v2.json",
+      "reviewedBy": "Codex verified ordered scene output hashes and media validation receipts",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down",
+      "inputs": [
+        {
+          "sha256": "83C8A59C3B856A78A7FF0F2334845AA11A5EBD84BDFA7BCE1DA8E446EB334A9E",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s01.mp4"
+        },
+        {
+          "sha256": "1A2CB0E310672F31DB390CC8A6DCF9FD43025DF8EBB233016E224FC1B75EBB6F",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s02.mp4"
+        },
+        {
+          "sha256": "727182EF9FB49AA40A0F7FEB556BF9072D4411237DBD16AA78E2B5633BD033BA",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s03.mp4"
+        },
+        {
+          "sha256": "08E74B79BC54B0211C3EBCEB24650E75D960AB4D5B77CD5DB3B9EDF48911031B",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s04.mp4"
+        },
+        {
+          "sha256": "CAFCF96EC2715FDF491A64FA3C86C54519108CD2C90103BFA524579CCA6CBC32",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s05.mp4"
+        },
+        {
+          "sha256": "1088CC0D0EB6C47340CF08F2AF6FA323D67B6E35DA5F1734CF171DB98336A8D9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s06.mp4"
+        },
+        {
+          "sha256": "0A7589D46D0BE1B6043C2B4D41600CDB9D90C038C0F34C86852F217B18E3FA8D",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s07.mp4"
+        },
+        {
+          "sha256": "A56AE0106DD5D586F54099697856A2A453BCEE792282A3ADFD0A55C8F70DBCB8",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s08.mp4"
+        },
+        {
+          "sha256": "9789FCD78CF25E0CE2EEEBF0713FB4D12E3472E0462A50906BC0174AB8F183E4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s09.mp4"
+        },
+        {
+          "sha256": "0BC2144FD6822C607071480C81326E10F326A4B98B4DF08879C092A8CD6A43E7",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s10.mp4"
+        },
+        {
+          "sha256": "E33DA6481F14BADE6F8EA3F7F65A7A32C0FA45961596E35B50CCB63CB0B40AE6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s11.mp4"
+        },
+        {
+          "sha256": "634E5BB050B7F7AA624E2123368788E97BB9FF1F1AC675ECB96EDB9F8AF6A5E4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s12.mp4"
+        },
+        {
+          "sha256": "F12B0CFA4A0DB4F5A03B8C8975BF9666A81A041A60BB329FFC396305E2632AB4",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s13.mp4"
+        },
+        {
+          "sha256": "86139E6D7DBB72248ADEE5282D1D23484A878B100775EE7329025A5C0D9884B3",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s14.mp4"
+        },
+        {
+          "sha256": "453D56D029F702BDBE49A6D3A197D8E6D82FDF113F2AEA1A672160CF39F8136A",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s15.mp4"
+        },
+        {
+          "sha256": "6219CB102B5181CCF5AB2AC3296CF8CA95AEB7552F267C04C262D5700B3768F9",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s16.mp4"
+        },
+        {
+          "sha256": "94525E5A3B48D1973D2B40D3A47B1937B5FD85E4369E87F86EABF43C85DEC032",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s17.mp4"
+        },
+        {
+          "sha256": "B188488442B7420D7EADBF7925C4F68F06694BF1C417B58430B73F7D72CB8CF6",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s18.mp4"
+        },
+        {
+          "sha256": "AF1B533E019CA5819D8644D8543C3235013A752D26FD5A1BC77204BD8FA6328C",
+          "path": "C:\\BytesStudio\\working\\20261229-135734-A-it-man-ph-ep001-the-internet-is-down\\renders\\recovery-v1\\final\\s19-v4.mp4"
+        }
+      ],
+      "manifestSha256": "5F1041C2A080B9A35D02C5F7EEFAEAD9090B0DE681470DDF0B854C6A835A8F85",
+      "authorizationSource": "User Phase 5 recover Episode 001 and standing local production authorization; subtitled animatic while required audio is unavailable",
+      "id": "ep001-assemble-final-v2"
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v7",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v7.json",
+      "manifestSha256": "19B77C1B2980DD8CD70A9C665E1B00D87388335DA2068B8961C89EF8C0664BA2",
+      "reviewedBy": "Codex reviewed v8 EEVEE animation, pixel-identical cached frames, restored fast PNG15 writes, original PNG sizes plus 25 percent, and the unchanged 20 GiB reserve",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "E14B53FACB8CA721AADDD219B8D4251B06A57F0BBF3B10103A46EA1CB4A875CD"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "BD16F96B0DC70C2AC5C788C726DCA2C8F44CB7056507086AF8FB922A1F998186"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v7",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v7.json",
+      "manifestSha256": "3D2831B1F708A9C4B58000533E834426B9D224CB386D55772DA16ECDDA8BA318",
+      "reviewedBy": "Codex reviewed v8 EEVEE animation, pixel-identical cached frames, restored fast PNG15 writes, original PNG sizes plus 25 percent, and the unchanged 20 GiB reserve",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "688DCE233EF68C4401B0F33B8936FD9FED164656C32DC212528AA3576D1B79F2"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "E14B53FACB8CA721AADDD219B8D4251B06A57F0BBF3B10103A46EA1CB4A875CD"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "BD16F96B0DC70C2AC5C788C726DCA2C8F44CB7056507086AF8FB922A1F998186"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v9-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v9-preview.json",
+      "manifestSha256": "DD2D85B761AC9E0D7AFD30FAB3ADF5AD46DFD2CE4DBF09B823813934D016DE2F",
+      "reviewedBy": "Codex reviewed ending-only v9 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v9.blend",
+          "sha256": "2C07DE6D1751386DA1058789C0FE662D262F41F478213C6D17ED3E103C2BB66D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff.json",
+          "sha256": "47A05633FE7799A077CA933B3604BC023981C882842E879506910EE48A050C70"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v10-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v10-preview.json",
+      "manifestSha256": "C78B71AC2A321C8FE2DEFB9FEA925CE50AD593975C4D097ED4BD17980137984C",
+      "reviewedBy": "Codex reviewed ending-only v10 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v10.blend",
+          "sha256": "E327970B167BEDB0804C3EB44E86C2B9F4A8A6E76004E8FD06B1FAE37619B032"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v10.json",
+          "sha256": "1293B6E1E6504474E986E884610E752E0490A5EB9565674BF88C001A508751A4"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v10-preview-assets-v2",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v10-preview-assets-v2.json",
+      "manifestSha256": "C78B71AC2A321C8FE2DEFB9FEA925CE50AD593975C4D097ED4BD17980137984C",
+      "reviewedBy": "Codex reviewed ending-only v10 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job. The source directory also contains the previously reviewed preserved v9 draft; its unchanged fingerprint is explicitly included.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v10.blend",
+          "sha256": "E327970B167BEDB0804C3EB44E86C2B9F4A8A6E76004E8FD06B1FAE37619B032"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v10.json",
+          "sha256": "1293B6E1E6504474E986E884610E752E0490A5EB9565674BF88C001A508751A4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v9.blend",
+          "sha256": "2C07DE6D1751386DA1058789C0FE662D262F41F478213C6D17ED3E103C2BB66D"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v11-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v11-preview.json",
+      "manifestSha256": "FD4BC2F02DD29C8410A679BDCFBF5387FC5CCE854F293952E4C00C683F0DDF57",
+      "reviewedBy": "Codex reviewed ending-only v11 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job. The source directory also contains the previously reviewed preserved v9 draft; its unchanged fingerprint is explicitly included.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v11.blend",
+          "sha256": "8BA492B3A05D27E6F44A4458D68CD3EBBBAC752AB5D1B01BE960D76B59A43953"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v11.json",
+          "sha256": "F5845E10091E7296C6230EF6CCDFBA6B6C978747D0929AA83804E29C1AF63629"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v10.blend",
+          "sha256": "E327970B167BEDB0804C3EB44E86C2B9F4A8A6E76004E8FD06B1FAE37619B032"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v9.blend",
+          "sha256": "2C07DE6D1751386DA1058789C0FE662D262F41F478213C6D17ED3E103C2BB66D"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v12-preview",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v12-preview.json",
+      "manifestSha256": "7D0F2749387FF9C3E911B804AB10A56A6D708AD93F3900BF9D0745627640626B",
+      "reviewedBy": "Codex reviewed ending-only v12 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job. The source directory also contains the previously reviewed preserved v9 draft; its unchanged fingerprint is explicitly included.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v12.blend",
+          "sha256": "F67EA9BFEC23A24E66E99AB05E82D7EEA35A8701B0804121E142732B69217727"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v12.json",
+          "sha256": "D3EB86216452E62234F673F55C7F349CB500170DA8F5E224FD4C4B7CC6D2D6EE"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v10.blend",
+          "sha256": "E327970B167BEDB0804C3EB44E86C2B9F4A8A6E76004E8FD06B1FAE37619B032"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v11.blend",
+          "sha256": "8BA492B3A05D27E6F44A4458D68CD3EBBBAC752AB5D1B01BE960D76B59A43953"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v9.blend",
+          "sha256": "2C07DE6D1751386DA1058789C0FE662D262F41F478213C6D17ED3E103C2BB66D"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-ending-v12-final",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\ending-v12-final.json",
+      "manifestSha256": "03F98CD0AD6849203CD9125B6CC4FDB9764B21838B76747B7E9FE490C1FD79E8",
+      "reviewedBy": "Codex reviewed ending-only v12 camera staging, reachable hand contacts, constrained butterfly and unchanged integer-frame prefix proof. EEVEE, two threads, one sequential job. The source directory also contains the previously reviewed preserved v9 draft; its unchanged fingerprint is explicitly included.",
+      "authorizationSource": "User EP001 complete local production request including automatic visual error correction",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v12.blend",
+          "sha256": "F67EA9BFEC23A24E66E99AB05E82D7EEA35A8701B0804121E142732B69217727"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v12.json",
+          "sha256": "D3EB86216452E62234F673F55C7F349CB500170DA8F5E224FD4C4B7CC6D2D6EE"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v10.blend",
+          "sha256": "E327970B167BEDB0804C3EB44E86C2B9F4A8A6E76004E8FD06B1FAE37619B032"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v11.blend",
+          "sha256": "8BA492B3A05D27E6F44A4458D68CD3EBBBAC752AB5D1B01BE960D76B59A43953"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\drafts\\EP001-Ang-Karera-ending-v9.blend",
+          "sha256": "2C07DE6D1751386DA1058789C0FE662D262F41F478213C6D17ED3E103C2BB66D"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-preview-batch-v9",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\preview-batch-v9.json",
+      "manifestSha256": "3C4C90C6EA49D490A43AB463F0DF8762B4801AFE8BEB57B3614C7BCDA76BF57D",
+      "reviewedBy": "Codex reviewed v12 ending, unchanged-prefix proof, native new ending frames, checksummed linked PNG bank, measured missing-frame preflight with unchanged 20 GiB reserve and 256 MiB assembly headroom",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "F67EA9BFEC23A24E66E99AB05E82D7EEA35A8701B0804121E142732B69217727"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v12.json",
+          "sha256": "D3EB86216452E62234F673F55C7F349CB500170DA8F5E224FD4C4B7CC6D2D6EE"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "E14B53FACB8CA721AADDD219B8D4251B06A57F0BBF3B10103A46EA1CB4A875CD"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "1BC29EE6451B096A7A5A80FA303FFA0F5BA66843E890652534BF179B1376F71B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    },
+    {
+      "id": "20261229-153522-b-ep001-ang-karera-final-batch-v9",
+      "projectDirectory": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera",
+      "manifestPath": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\jobs\\final-batch-v9.json",
+      "manifestSha256": "C2DE20DFAE2F6D5B279A92616968EB87694916ADADD60B5AA194B535A04A41B9",
+      "reviewedBy": "Codex reviewed v12 ending, unchanged-prefix proof, native new ending frames, checksummed linked PNG bank, measured missing-frame preflight with unchanged 20 GiB reserve and 256 MiB assembly headroom",
+      "authorizationSource": "User EP001 full local production request, exact launcher project; standing AGENTS.md automatic production",
+      "inputs": [
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\blender\\EP001-Ang-Karera.blend",
+          "sha256": "F67EA9BFEC23A24E66E99AB05E82D7EEA35A8701B0804121E142732B69217727"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\ending-source-diff-v12.json",
+          "sha256": "D3EB86216452E62234F673F55C7F349CB500170DA8F5E224FD4C4B7CC6D2D6EE"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\final-png-recompression.json",
+          "sha256": "E47FE1E28F341A66913B5699BB166FCB8482AD0DCD9979309E9A825295B8A2D4"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\reports\\png-compression-budget.json",
+          "sha256": "E14B53FACB8CA721AADDD219B8D4251B06A57F0BBF3B10103A46EA1CB4A875CD"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\__pycache__\\scene_loader.cpython-311.pyc",
+          "sha256": "3B0E31B6122FADA9F61ABF794CC420494C337B49046EFFC7B15384E3397EF28D"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scene-loader\\scene_loader.py",
+          "sha256": "1BC29EE6451B096A7A5A80FA303FFA0F5BA66843E890652534BF179B1376F71B"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\scripts\\reference_views.py",
+          "sha256": "E90003014DE8FF09C3C857CEC951D162E3FBD8E9DE5F16B8A34B23DBE3EDD386"
+        },
+        {
+          "path": "C:\\BytesStudio\\working\\20261229-153522-B-EP001-Ang-Karera\\storyboard.json",
+          "sha256": "B7FBCE15DA2E895E42999A545948B2CAAFC12EBDA977C52552ED3F7C91E4CDBC"
+        }
+      ]
+    }
+  ]
+}

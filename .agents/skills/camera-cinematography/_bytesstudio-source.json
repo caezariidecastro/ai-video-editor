@@ -1,0 +1,17 @@
+{
+  "name": "camera-cinematography",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/camera-cinematography",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/camera-cinematography",
+  "upstreamSkillSha256": "0838fe51a882af69b47d598b09ef3c921852e498a394d35b793d607826e43ece",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "308c36bb4f06aa2836e397973f12a7b9316a5ff9ef411e832f81df769a1db217",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

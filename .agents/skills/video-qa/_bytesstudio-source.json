@@ -1,0 +1,15 @@
+{
+  "name": "video-qa",
+  "repository": "iamaanahmad/agents-video-editing-skills",
+  "path": "skills/video-qa",
+  "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+  "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/video-qa",
+  "upstreamSkillSha256": "7cf1825dd06897448c99baf9561f47564f0884793c9c3c8b44a5917d980a9571",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional",
+    "Bundled helper resolves explicit Phase 1 executable; exporter refuses overwriting existing files"
+  ],
+  "installedSkillSha256": "7bf464112e1d8980c01c2512be0b85eca4824db4f512d321d1e2abf148a35422",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

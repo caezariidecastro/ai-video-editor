@@ -1,0 +1,14 @@
+{
+  "name": "threejs-exporters",
+  "repository": "cloudai-x/threejs-skills",
+  "path": "skills/threejs-exporters",
+  "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "sourceUrl": "https://github.com/cloudai-x/threejs-skills/tree/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-exporters",
+  "upstreamSkillSha256": "d089aaa8897163cfeba18757b3e983049ae1ee800ee990f1944109d79dba2925",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "c4042eba6a8800c737208c9f51a43b977c72c9206f17d2d3ffe594b751e196f8",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

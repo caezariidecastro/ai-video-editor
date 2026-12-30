@@ -1,0 +1,52 @@
+name: Content brief
+description: Define a content deliverable, its audience, brand references, and acceptance criteria.
+title: "[Content] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use repository-relative references or approved public links. Keep private
+        assets in their authorized storage. This brief does not authorize paid
+        generation, private uploads, or publishing.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Audience and intended outcome
+      description: Identify the audience, their need, the main message, and the desired action or understanding.
+    validations:
+      required: true
+  - type: textarea
+    id: brand
+    attributes:
+      label: Product and brand references
+      description: Link the applicable brand profile, approved examples, terminology, and product evidence. Mark missing or unapproved guidance explicitly.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable and constraints
+      description: Specify format, channel, duration or length, aspect ratio, language, requested style, required audio or captions, deadline, and editable sources.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Claims, assets, and permissions
+      description: List factual claims and dated sources, supplied assets and rights, and relevant provider or cost limits. Use unknown where evidence is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Observable acceptance criteria
+      description: State what reviewers will inspect, the relevant content-quality criteria, and the evidence needed to pass. Include a baseline when comparing quality.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials and unauthorized private assets from this issue and its attachments.
+          required: true

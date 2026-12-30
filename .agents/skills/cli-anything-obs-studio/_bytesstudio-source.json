@@ -1,0 +1,16 @@
+{
+  "name": "cli-anything-obs-studio",
+  "repository": "HKUDS/CLI-Anything",
+  "path": "skills/cli-anything-obs-studio",
+  "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+  "sourceUrl": "https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-obs-studio",
+  "upstreamSkillSha256": "3edae4b547c60bc4fa9f3a21cddab05e13fafbbde0d68e586f29a252a4a2e696",
+  "conditions": [
+    "Additional cli-anything Python harness not installed or activated; native desktop applications unchanged"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "9c08794a007a9ce1ee2ea14d72b267cd08aef183276eb12ba431d29a0d3f5dc5",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

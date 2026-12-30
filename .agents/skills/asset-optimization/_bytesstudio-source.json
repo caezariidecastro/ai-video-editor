@@ -1,0 +1,17 @@
+{
+  "name": "asset-optimization",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/asset-optimization",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/asset-optimization",
+  "upstreamSkillSha256": "37a0f4a04b9015ca892a4c87529737e900e77e58f3022b886e932ab5cb28533c",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "f4a41879e95410fa6052cff50626391e2b851a070e2a03d84fac99ebc6c42117",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

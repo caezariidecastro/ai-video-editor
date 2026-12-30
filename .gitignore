@@ -1,0 +1,102 @@
+# Dependencies, virtual environments and locally installed production tools.
+# Keep package manifests, lockfiles, scripts and tool/version configuration.
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.venv/
+venv/
+/venvs/
+/tools/blender/
+/tools/ffmpeg/
+/models/
+
+# Keep only the prompts README and reusable mode A-C prompts in Git.
+/prompts/*
+!/prompts/README.md
+!/prompts/mode-a.md
+!/prompts/mode-b.md
+!/prompts/mode-c.md
+
+# Local production reports, working projects and generated assets.
+/reports/
+/working/*
+!/working/README.md
+
+# Temporary files, downloads, logs and local backups.
+cache/
+.cache/
+tmp/
+temp/
+.tmp/
+.temp/
+logs/
+backups/
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.part
+*.partial
+*.crdownload
+*.autosave
+.autosave/
+autosaves/
+*.blend[0-9]
+*.blend[0-9][0-9]
+/render-auto-backup-*.ps1
+
+# Python bytecode, test/tool caches and generated build output.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+.eslintcache
+*.tsbuildinfo
+.vite/
+.parcel-cache/
+/build/
+/dist/
+playwright-report/
+test-results/
+blob-report/
+
+# HyperFrames/browser state and generated render intermediates.
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+.render-manager/
+/animation-test/test.mp4
+/nvenc-test.mp4
+
+# Local credentials; retain example/template files for project setup.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+.envrc
+
+# Operating-system metadata.
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/

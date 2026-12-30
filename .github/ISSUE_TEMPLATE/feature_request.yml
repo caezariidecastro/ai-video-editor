@@ -1,0 +1,44 @@
+name: Feature request
+description: Propose a focused improvement to development or production workflows.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and affected workflow
+      description: Describe a concrete task and who is affected.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include inputs, expected output, and the smallest useful scope.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable conditions that would show the change works.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include existing tools or a manual approach, if relevant.
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Compatibility and operational constraints
+      description: Identify affected languages or tools, version pins, hardware, dependencies, costs, and approval needs. A request does not authorize paid services or production changes.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for an existing request covering this behavior.
+          required: true
+        - label: I removed credentials and private information from this request.
+          required: true

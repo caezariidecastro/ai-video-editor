@@ -1,0 +1,17 @@
+{
+  "name": "realistic-style",
+  "repository": "arjun988/blender-skills",
+  "path": ".claude/skills/realistic-style",
+  "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26",
+  "sourceUrl": "https://github.com/arjun988/blender-skills/tree/7738b6a02d974a4c6c40ae071ac9e5976b104f26/.claude/skills/realistic-style",
+  "upstreamSkillSha256": "1e61757ec4f9fed5502e7a2c145bf1a8b01da3a6e0988b32c042d1eeeab1b491",
+  "conditions": [
+    "MCP-oriented upstream guide; local compatibility note routes recipes to reviewed bpy on Blender 4.5.18; no MCP server installed",
+    "Legacy EEVEE settings require API inspection before use"
+  ],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "66d850cc4fc814b1b70170fe20d405d966f8132ddc9c324981df808dd8cb4f34",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

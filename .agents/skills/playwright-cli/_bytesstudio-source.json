@@ -1,0 +1,14 @@
+{
+  "name": "playwright-cli",
+  "repository": "microsoft/playwright-cli",
+  "path": "skills/playwright-cli",
+  "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+  "sourceUrl": "https://github.com/microsoft/playwright-cli/tree/030f1f2d2e9462631507ec8a4957d79d5f9ae5c5/skills/playwright-cli",
+  "upstreamSkillSha256": "5496dc89594cae778ee7b06d96a7ad494419e1d6a7cbead885737da4840f683b",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "1763fed6e8e9c18d6ab33c7e2af02e21ea140e62dfcd3c5f75160c5659ef5f81",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "vertical-shorts",
+  "repository": "iamaanahmad/agents-video-editing-skills",
+  "path": "skills/vertical-shorts",
+  "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
+  "sourceUrl": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/vertical-shorts",
+  "upstreamSkillSha256": "88ae5c254915dcc22c5d341d7b08e64046ea2f25f7ff6d2ab0ebfc0a58168996",
+  "conditions": [],
+  "patches": [
+    "Added project compatibility and authorization note; upstream version/transport defaults are conditional"
+  ],
+  "installedSkillSha256": "7ff7a9b8b3cfa47877e38e47450a9eccaaa42605d5664f41d704dd6b0282cefb",
+  "scope": "C:/BytesStudio/.agents/skills"
+}

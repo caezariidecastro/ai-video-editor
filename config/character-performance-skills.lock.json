@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "scope": "BytesStudio project-local character performance skills",
+  "skills": [
+    {
+      "name": "voiceover-direction",
+      "sources": [
+        "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/references/voice-directions.md",
+        "https://github.com/iamaanahmad/agents-video-editing-skills/blob/263d96de152fb725e8e01b4c7d44ee4f02a0b8a7/skills/voiceover-tts/SKILL.md"
+      ],
+      "files": [
+        {
+          "path": "LICENSE.openai.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "references/voice-directions.md",
+          "sha256": "5da0a4c59bdadb47d1795f51a9708b515fbf2901f0ca808cc5c66d83a336986d"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e338c8260d00ce9ef23608179cf93bbd97869e9c5c69a492f93ead1376e1a033"
+        }
+      ]
+    },
+    {
+      "name": "three-d-body-animation",
+      "sources": [
+        "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/66dc2e977c1fe51909d8094ee3bf30cf3f02d93e/skills/three-d-body-animation/SKILL.md"
+      ],
+      "files": [
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "f76cc9cdd8dc99d030a76cf2395a59bfb99bb5360102dd3da2942d035eb46eb5"
+        },
+        {
+          "path": "references/line-of-action.md",
+          "sha256": "bfa7686416a7090c96fd49b4695448edaa257550d6ceaab86cf93646a5988043"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "388973c7a622754bdb40e222e7fe4fe01500e7bbb14ec501873aa2b7e4766013"
+        }
+      ],
+      "upstreamSkillSha256": "f6d201b48cf015b7ae60964e9382d858f270b6a6124f68bb530b0f8e75754fdb"
+    },
+    {
+      "name": "three-d-hands-contacts",
+      "sources": [
+        "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/66dc2e977c1fe51909d8094ee3bf30cf3f02d93e/skills/three-d-hands-contacts/SKILL.md"
+      ],
+      "files": [
+        {
+          "path": "LICENSE.upstream.txt",
+          "sha256": "f76cc9cdd8dc99d030a76cf2395a59bfb99bb5360102dd3da2942d035eb46eb5"
+        },
+        {
+          "path": "references/contact-audit.md",
+          "sha256": "55679715fc81ceb881e39a763f12eab8ab88d1a4ca9ad02b454423dcac510233"
+        },
+        {
+          "path": "scripts/audit_contacts.py",
+          "sha256": "6e7c6cb020d4b7b975d76ad1aed058419e32cd73d271d324a200b214f516daf9"
+        },
+        {
+          "path": "scripts/blender_contact_exercise.py",
+          "sha256": "7598916cc54019d84b860ec89c745ceb891504c0607f1f78c75148c55e067ada"
+        },
+        {
+          "path": "scripts/test_audit_contacts.py",
+          "sha256": "05360d407f6b65db52dce5d98c5d172ad522c63b62fdc0af7fd3b94c6e2b804f"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "78a7b5aa6bbde85e2eb0e8bf3a75413fb44018f2aa243178c8693dce31aff961"
+        }
+      ],
+      "upstreamSkillSha256": "8c8863384d8903faca773e0c2e8141e091dcc2de9093cdd99aacbcff8dc25574"
+    },
+    {
+      "name": "facial-acting-lip-sync",
+      "sources": [
+        "https://github.com/DanielSWolf/rhubarb-lip-sync/tree/v1.14.0",
+        "https://www.youtube.com/watch?v=NEZVF93fKsM"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "db43dac80cdd3f78c8495aa9c9c309e77b238049ac93e13729c17353aa8168b4"
+        }
+      ]
+    }
+  ]
+}

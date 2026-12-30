@@ -1,5 +1,7 @@
 # BytesStudio production skill library
 
+The [character acting and voiceover extension](character-animation-and-voiceover-research.md#installed-skills) adds voice direction, dialogue acting, rig and contact checks, and facial acting with lip sync.
+
 Installed and checked 2026-12-29T15:24:53.1357141+08:00.
 
 **54 new project-local skills installed; 79 discoverable skill entries total.** All 25 pre-existing skills and their supporting files were preserved. The separate pre-existing HyperFrames documentation resources were also retained.

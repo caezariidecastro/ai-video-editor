@@ -12,6 +12,27 @@ Use [the contribution guide](CONTRIBUTING.md) for GitHub issues and pull request
 and [the hook guide](.agents/hooks/README.md) for local documentation checks.
 Preserve the reviewed production skills under `.agents/skills/`.
 
+## Content, product and brand alignment
+
+For audience-facing content, read [content instructions](.agents/instructions/content.md)
+and the [brand context index](.agents/brand/README.md). Select the subject named in
+the request or project; the production workspace's identity does not describe
+every client or fictional story. Reuse the brief and verified product/asset
+evidence, mark unconfirmed brand decisions as draft, and apply the
+[content quality rules](.agents/rules/content-quality.md). Use the
+[content workflow](.agents/workflows/content.md) alongside the existing production
+workflow, preserving automatic local execution and all authorization boundaries.
+
+For genre or video-theme planning, use [video-genre-director](.agents/skills/video-genre-director/SKILL.md)
+and the [ten-family guide](documentation/video-genre-skills.md). Load only the
+selected playbook and keep the requested medium, audience and brand.
+
+For skill selection or maintenance, follow the [skill policy](.agents/policies/skills.md).
+The ERPat reference supplied structural ideas; do not copy its proprietary files,
+brand identity or operational conventions. See the
+[reference review](documentation/erpat-agent-reference-review.md) and
+[skill research](documentation/agent-content-alignment-research.md).
+
 ## Scope and preservation
 
 These instructions apply to BytesStudio and its projects. Preserve existing workstation configuration, compatibility requirements, installed dependencies, pinned versions, editable sources, implementation progress and approved exports. Read project instructions and relevant installed production skills before changing a project.

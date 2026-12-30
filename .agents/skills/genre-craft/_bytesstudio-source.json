@@ -1,0 +1,65 @@
+{
+  "name": "genre-craft",
+  "repository": "danjdewhurst/story-skills",
+  "path": "skills/genre-craft",
+  "commit": "f2afa9ad560096634831d56f9bedbab21bc65b02",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+  "acquiredAt": "2026-12-30T09:30:43.122Z",
+  "acquisition": "Official skill-installer method download into reviewed staging; verified Markdown-only source copied into project",
+  "upstreamFiles": [
+    {
+      "path": "references/comedy.md",
+      "sha256": "9f32de341dbec20910c062d2389117da874e59c203b73c18d79f2199e43ec3be"
+    },
+    {
+      "path": "references/fantasy.md",
+      "sha256": "a340a58f5a5d300b060cd2449be10715d3a429f2877e9a40a31d1f3403cb7f18"
+    },
+    {
+      "path": "references/historical.md",
+      "sha256": "5cf404b64edcab53d5c32c9c2c2e764e0cea544e9263472ceb2f063620feb58a"
+    },
+    {
+      "path": "references/horror.md",
+      "sha256": "61fd22293b91bc940b627f0d5a61a3998f12d69bf87986deb44c20ee41143ab0"
+    },
+    {
+      "path": "references/mg-ya.md",
+      "sha256": "438e4e22bacc6c6ccb01ab57c03aa16502b8de6c3afcde8c670c2aebccc07ecc"
+    },
+    {
+      "path": "references/mystery-fair-play.md",
+      "sha256": "b02d7291a2ea2eaf32bc9fb4afd87dfdc2697d87de0acd646181f6fef353d5b1"
+    },
+    {
+      "path": "references/romance-beats.md",
+      "sha256": "9b4f4f93037f662118fc317e4670a1da0376302fe371e6c82db5dc62509adadd"
+    },
+    {
+      "path": "references/scifi-pipeline.md",
+      "sha256": "aa27244ac38c26d6c85084f0bcb8e2e4ff5c17cb48bea3498b4e57ce61a81549"
+    },
+    {
+      "path": "references/serial-episodic.md",
+      "sha256": "861a4a6b92f90b3164742067180ec8b612dfa2efa27219bd6a337efad7510428"
+    },
+    {
+      "path": "references/thriller.md",
+      "sha256": "7501d989782d176a8bc41e98a970ce87d8bbec0d605f9d4c9089af1b9ce29e68"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "27a76323cf70de68c651262be1565042b305ed0bafee7d1286ade31734abb801"
+    }
+  ],
+  "upstreamLicenseSha256": "1c8c7a7b5bef62874f510f603f02ada40f5880668e8983d2fc7d1150b4318226",
+  "patches": [
+    "Added prominent BytesStudio video-scope note and adapter link",
+    "Changed absent optional sibling conventions link to pinned upstream URL",
+    "Included root MIT notice and original local video adapter"
+  ],
+  "installedSkillSha256": "db892355153b41e440cc4a9422a7928d46ce9f96dba83da4df01d922676618cb",
+  "runtimeInstalled": false,
+  "sourceCommandsExecuted": false
+}

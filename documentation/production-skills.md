@@ -144,3 +144,13 @@ Two further guides cover flat 2D cinematography (`huashu-art-motion`) and 2D cha
 ## Storytelling and current-content research extension
 
 Four additions cover narrative craft (`storytelling`), opening lines (`viral-hooks`), recent cross-source research (`last30days`) and dated view/trend comparison (`content-performance-research`, an original local guide). The catalog now contains 91 skills after this addition. See [story-research-skills.md](story-research-skills.md), config/story-research-skills.lock.json and its installation reports for source revisions, preservation checks and source-access limitations. Earlier batch totals remain historical records.
+
+## Video genre and theme extension
+
+The 2026-12-30 extension adds the licensed `genre-craft` fiction supplement and
+the original `video-genre-director` with ten video-family playbooks. See the
+[usage and installation record](video-genre-skills.md),
+[dated platform research](video-genres-research.md) and
+[extension lock](../config/video-genre-skills.lock.json). These are instruction
+guides, not new rendering engines or a measured global genre ranking. Existing
+skill batches, tool pins and approval controls are preserved.

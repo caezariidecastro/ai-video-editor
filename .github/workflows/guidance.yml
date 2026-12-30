@@ -1,0 +1,33 @@
+name: Guidance checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guidance-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  guidance:
+    name: Guidance Markdown and hook tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the proposed changes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          lfs: false
+          submodules: false
+      - name: Report runner tools
+        run: |
+          node --version
+          git --version
+      - name: Check guidance Markdown
+        run: node .agents/hooks/check-guidance.cjs
+      - name: Test the local guidance checker and hook installer
+        run: node --test .agents/hooks/check-guidance.test.cjs

@@ -30,10 +30,24 @@ evidence. Keep credentials, private production assets, and sensitive logs out of
 issues and pull requests. Preserve existing approval requirements for production,
 security controls, paid services, and private uploads.
 
+For creative work, use the content brief or content quality issue form; for skill
+changes, use the skill proposal form. The [GitHub workflow guide](.github/README.md)
+describes their scope and the prepared CI checks. Link the selected
+[brand context](.agents/brand/README.md), the piece's brief and its actual
+[content review](.agents/templates/content-review.md) when applicable. Keep
+unverified facts and unpublished assets out of public evidence. Existing work
+does not need a new issue or a full brief for a small edit.
+
 Use the [pull request template](.github/pull_request_template.md) to describe the
 problem, resulting behavior, validation, and any material risk or recovery steps.
 Link related issues where applicable. Explain intentional version changes and
 mark checks not performed accurately.
+
+The guidance-check workflow is prepared locally for pull requests. It runs the
+existing limited Markdown checks and hook tests, with no dependency installation
+or production command. It has not been run remotely. Preparing this file does not
+publish a workflow, set branch protection, create issues or open a PR. A maintainer
+must review remote activation under existing authorization before pushing it.
 
 The issue forms and PR template were authored for BytesStudio using GitHub's
 documented formats, reviewed on 2026-12-29:

@@ -9,6 +9,13 @@ reviewed upstream material: preserve provenance, notices, locks, and local
 compatibility adapters. Change a skill only when the task specifically calls for
 it and follow the established skill update procedure.
 
+The first-party `skills/brand-content-alignment/` and `skills/video-genre-director/`
+content skills are maintained under the [skill policy](policies/skills.md), outside
+historical upstream batches. Keep their references canonical and validate them
+separately from the documentation
+hook, which excludes all skill folders. Do not use this exception to alter other
+reviewed skills or their locks.
+
 Use repository-relative Markdown links and fenced examples with a language tag.
 Document which checks actually run and which need a separate installed tool.
 Markdown policies and rules do not alter sandbox, approval, credential, or memory

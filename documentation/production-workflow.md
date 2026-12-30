@@ -4,7 +4,7 @@ Adopted 2026-12-29, Asia/Manila. The standing authorization in [root AGENTS.md](
 
 ## Establish and resume the project
 
-1. Read the request, root and project instructions, relevant installed skills, existing screenplay, character/environment definitions and recorded project state. Preserve approved sources and exports. Use a unique project ID and versioned output names.
+1. Read the request, root and project instructions, relevant installed skills, existing screenplay, character/environment definitions and recorded project state. For audience-facing work, resolve the selected [brand context](../.agents/brand/README.md) and applicable [content brief](../.agents/templates/content-brief.md) fields; preserve the subject, genre and existing approved identity. Preserve approved sources and exports. Use a unique project ID and versioned output names.
 2. Work under `C:\BytesStudio\working\<project-id>`. Existing projects may retain their source location; record that path rather than moving or replacing the project. Load only authorized local or connected assets. Resolve shared library references locally when available; if the NAS is absent, use available local assets and record unavailable dependencies.
 3. Inspect `config/storage.json`, `config/workstation.json`, the compatibility matrix, existing setup reports and actual executable paths. Some audit records predate installation progress. Check the current installation before considering a missing component or reinstall. Reuse pinned dependencies; do not update drivers, security settings or unrelated applications.
 4. Set project defaults to 960 x 540 preview, 1920 x 1080 final, 24 FPS where supported, one render job, one browser worker where supported, H.264 NVENC with libx264 fallback, AAC and 8-bit `yuv420p`. Honor explicit requirements, existing approved timing and aspect ratio. Write resolved settings into the manifest; do not modify historical workstation presets.
@@ -65,6 +65,11 @@ Use stage/scene states such as `pending`, `running`, `verified`, `blocked`, `fai
 At each stage transition and after every completed preview/final scene, persist the outcome and validation evidence before scheduling more work. On resume, validate JSON and referenced artifacts, process liveness, input/settings fingerprints and recorded checksums. Reuse verified outputs only while they match; invalidate changed scenes and downstream assembly/encoding/subtitle outputs as necessary without touching unrelated completed work. Persist failed attempts too, so restarting cannot trigger an endless retry loop.
 
 ## Perform automatic QA
+
+Apply the [content quality rules](../.agents/rules/content-quality.md) for factual
+support, promise/payoff, brand continuity, rights and audience understanding.
+Record editorial evidence alongside the required technical QA; neither replaces
+the other. This review adds no routine preview approval pause.
 
 Inspect frames from every scene at its beginning, middle and end, plus important poses, transitions, asset appearances and subtitle boundaries. Adjust samples for very short scenes so timestamps remain inside the scene. Generate a labeled contact sheet containing samples from every scene and inspect it along with full-size frames. Review representative preview and final output; do not infer final quality solely from a successful preview.
 

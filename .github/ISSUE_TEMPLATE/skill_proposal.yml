@@ -1,0 +1,51 @@
+name: Skill proposal
+description: Propose a skill addition or revision with provenance, compatibility, and evaluation evidence.
+title: "[Skill] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A proposal does not authorize installation, runtime upgrades, API spending,
+        account changes, or private uploads. Preserve reviewed skills and locks.
+  - type: textarea
+    id: gap
+    attributes:
+      label: Task and gap in existing guidance
+      description: Describe a repeatable task, when this skill should trigger, and why installed skills or a small project guide are insufficient.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source, revision, and reuse rights
+      description: Provide the publisher URL, exact revision, license or reuse permission, and relevant files. For original local guidance, identify its owner and evidence sources.
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and instruction conflicts
+      description: Identify runtime, hardware, tools, network, credentials, privacy, cost, automatic updates, and conflicts with BytesStudio policies. Separate guide availability from working capability.
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Evaluation and acceptance criteria
+      description: Define representative tasks, a fixed baseline brief, measurable or reviewer-assessed quality criteria, failure cases, and evidence required before adoption.
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Maintenance and recovery
+      description: State the proposed location, routing links, provenance or lock updates, revalidation conditions, and how to restore the previous guidance.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked existing skills and removed credentials and unauthorized private information.
+          required: true
